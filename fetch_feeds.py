@@ -1,24 +1,49 @@
-# RSSを集めて articles.json を作るスクリプト（標準ライブラリだけで動きます）
-import json, re, urllib.request
+# RSSを集める → 日本語に翻訳 → 新着を通知 → articles.json に保存
+import json, os, re, time, urllib.request, urllib.parse
 import xml.etree.ElementTree as ET
 from email.utils import parsedate_to_datetime
 
-# ★ 集めたいRSSはここに足すだけでOK
+# ★ 集めたいRSS：(表示名, URL, アドオン専用フィードか)。足すだけでOK
 FEEDS = [
-    "https://www.blendernation.com/feed/",
-    "https://www.blendernation.com/category/add-ons/feed/",
+    ("BlenderNation", "https://www.blendernation.com/feed/", False),
+    ("BlenderNation", "https://www.blendernation.com/category/add-ons/feed/", True),
+    ("Blender Developers", "https://code.blender.org/feed/", False),
 ]
-# 優先したい話題のキーワード（小文字で書く）
+# 優先したい話題（小文字の英語で書く）
 PRIORITY = ["model", "rig", "armature", "weight paint", "skin", "sculpt", "retopo", "uv", "mesh"]
+ADDON_WORDS = ["add-on", "addon", "add on", "plugin", "plug-in"]
+NTFY_TOPIC = os.environ.get("NTFY_TOPIC", "")   # 通知用の合言葉（任意）
+SITE_URL = os.environ.get("SITE_URL", "")
+
+def get(url):
+    req = urllib.request.Request(url, headers={"User-Agent": "blender-news-app"})
+    return urllib.request.urlopen(req, timeout=30).read()
 
 def clean(text):
     return re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " ", text or "")).strip()
 
-articles = {}
-for url in FEEDS:
+def translate(text):
+    if not text:
+        return ""
     try:
-        req = urllib.request.Request(url, headers={"User-Agent": "blender-news-app"})
-        root = ET.fromstring(urllib.request.urlopen(req, timeout=30).read())
+        q = urllib.parse.quote(text)
+        data = json.loads(get("https://translate.googleapis.com/translate_a/single"
+                              f"?client=gtx&sl=en&tl=ja&dt=t&q={q}"))
+        time.sleep(0.3)
+        return "".join(p[0] for p in data[0] if p[0])
+    except Exception as e:
+        print("翻訳失敗:", e)
+        return ""
+
+try:
+    old = {a["link"]: a for a in json.load(open("articles.json", encoding="utf-8"))}
+except Exception:
+    old = {}
+
+cur = {}
+for source, url, addon_feed in FEEDS:
+    try:
+        root = ET.fromstring(get(url))
     except Exception as e:
         print("取得失敗:", url, e)
         continue
@@ -32,12 +57,34 @@ for url in FEEDS:
         except Exception:
             continue
         blob = (title + " " + summary + " " + " ".join(cats)).lower()
-        hits = [k for k in PRIORITY if k in blob]
-        articles[link] = {"title": title, "link": link, "date": date,
-                          "summary": summary, "tags": cats[:4],
-                          "priority": len(hits) > 0}
+        is_addon = addon_feed or any(w in blob for w in ADDON_WORDS)
+        if link in cur:
+            cur[link]["is_addon"] = cur[link]["is_addon"] or is_addon
+            continue
+        prev = old.get(link, {})
+        has_ja = bool(prev.get("title_ja"))
+        cur[link] = {
+            "title": title, "link": link, "date": date, "summary": summary,
+            "tags": cats[:4], "source": source, "is_addon": is_addon,
+            "priority": any(k in blob for k in PRIORITY),
+            "title_ja": prev["title_ja"] if has_ja else translate(title),
+            "summary_ja": prev.get("summary_ja", "") if has_ja else translate(summary),
+        }
 
-result = sorted(articles.values(), key=lambda a: a["date"], reverse=True)[:100]
+# 新着通知（初回は大量に鳴らないよう、過去データがある時だけ）
+new = sorted((a for l, a in cur.items() if l not in old), key=lambda a: not a["priority"])
+if NTFY_TOPIC and old and new:
+    lines = ["・" + (a["title_ja"] or a["title"]) for a in new[:5]]
+    body = {"topic": NTFY_TOPIC, "title": f"Blender新着 {len(new)}件",
+            "message": "\n".join(lines), "click": SITE_URL}
+    try:
+        urllib.request.urlopen(urllib.request.Request(
+            "https://ntfy.sh", data=json.dumps(body).encode("utf-8"),
+            headers={"Content-Type": "application/json"}), timeout=30)
+    except Exception as e:
+        print("通知失敗:", e)
+
+result = sorted({**old, **cur}.values(), key=lambda a: a["date"], reverse=True)[:150]
 with open("articles.json", "w", encoding="utf-8") as f:
     json.dump(result, f, ensure_ascii=False, indent=1)
-print(len(result), "件を保存しました")
+print(len(result), "件を保存、新着", len(new), "件")
