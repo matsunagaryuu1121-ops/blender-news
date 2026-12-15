@@ -14,7 +14,8 @@ PRIORITY = ["model", "rig", "armature", "weight paint", "skin", "sculpt", "retop
 ADDON_WORDS = ["add-on", "addon", "add on", "plugin", "plug-in"]
 NTFY_TOPIC = os.environ.get("NTFY_TOPIC", "")   # 通知用の合言葉（任意）
 SITE_URL = os.environ.get("SITE_URL", "")
-MAX_CALLS = 120   # 1回の実行で翻訳する最大回数（残りは次回に回す）
+MAX_CALLS = 120
+PAGES = int(os.environ.get("BACKFILL_PAGES", "1") or 1)   # 何ページ分さかのぼるか   # 1回の実行で翻訳する最大回数（残りは次回に回す）
 
 def get(url):
     req = urllib.request.Request(url, headers={"User-Agent": "blender-news-app"})
@@ -60,8 +61,10 @@ try:
 except Exception:
     old = {}
 
+# 各RSSの2ページ目以降は「?paged=2」のようにURLの後ろに付けて取る
+targets = [(s, u if p == 1 else f"{u}?paged={p}", a) for s, u, a in FEEDS for p in range(1, PAGES + 1)]
 cur = {}
-for source, url, addon_feed in FEEDS:
+for source, url, addon_feed in targets:
     try:
         root = ET.fromstring(get(url))
     except Exception as e:
@@ -103,7 +106,7 @@ for field, src in (("title_ja", "title"), ("summary_ja", "summary")):
 
 # 新着通知（初回は大量に鳴らないよう、過去データがある時だけ）
 new = sorted((a for l, a in cur.items() if l not in old), key=lambda a: not a["priority"])
-if NTFY_TOPIC and old and new:
+if NTFY_TOPIC and old and new and PAGES == 1:   # 過去分の取り込み時は通知しない
     lines = ["・" + (a["title_ja"] or a["title"]) for a in new[:5]]
     body = {"topic": NTFY_TOPIC, "title": f"Blender新着 {len(new)}件",
             "message": "\n".join(lines), "click": SITE_URL}
@@ -114,7 +117,7 @@ if NTFY_TOPIC and old and new:
     except Exception as e:
         print("通知失敗:", e)
 
-result = sorted({**old, **cur}.values(), key=lambda a: a["date"], reverse=True)[:150]
+result = sorted({**old, **cur}.values(), key=lambda a: a["date"], reverse=True)[:3000]
 with open("articles.json", "w", encoding="utf-8") as f:
     json.dump(result, f, ensure_ascii=False, indent=1)
 done = sum(1 for a in result if a.get("title_ja"))
