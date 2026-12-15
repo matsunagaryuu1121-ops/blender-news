@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Blenderアドオン新着</title>
+<style>
+:root{--bg:#f3f5f7;--card:#fff;--text:#1d2630;--sub:#5d6b79;--line:#d9e0e6;--accent:#2a6f97;--pri:#e8f1f8}
+@media (prefers-color-scheme:dark){:root{--bg:#12181e;--card:#1b242c;--text:#e6ecf1;--sub:#9aa9b6;--line:#2c3945;--accent:#6bb3dc;--pri:#1f3342}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font:16px/1.6 system-ui,"Hiragino Sans","Noto Sans JP",sans-serif}
+header{padding:20px 16px 8px;max-width:720px;margin:auto}
+h1{font-size:1.3rem;margin:0}
+#updated{color:var(--sub);font-size:.85rem;margin:2px 0 12px}
+.tools{display:flex;flex-direction:column;gap:10px}
+input[type=search]{width:100%;padding:12px;border:1px solid var(--line);border-radius:8px;background:var(--card);color:var(--text);font-size:1rem}
+.chips{display:flex;gap:8px;flex-wrap:wrap}
+.chip{padding:6px 12px;border:1px solid var(--line);border-radius:999px;background:var(--card);color:var(--text);font-size:.9rem;cursor:pointer}
+.chip[aria-pressed=true]{background:var(--accent);color:#fff;border-color:var(--accent)}
+main{max-width:720px;margin:auto;padding:8px 16px 40px}
+a.item{display:block;padding:14px;margin-top:10px;background:var(--card);border:1px solid var(--line);border-radius:10px;color:inherit;text-decoration:none}
+a.item.pri{border-left:5px solid var(--accent);background:linear-gradient(var(--pri),var(--card))}
+a.item:focus-visible,.chip:focus-visible,input:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.t{font-weight:700}
+.m{color:var(--sub);font-size:.82rem;margin:2px 0}
+.s{color:var(--sub);font-size:.9rem}
+.badge{font-size:.75rem;color:var(--accent);font-weight:700}
+.empty{color:var(--sub);padding:24px 0}
+</style>
+</head>
+<body>
+<header>
+  <h1>Blenderアドオン新着</h1>
+  <p id="updated">読み込み中…</p>
+  <div class="tools">
+    <input id="q" type="search" placeholder="キーワードで絞り込み（例: rig, UV）" aria-label="キーワード">
+    <div class="chips">
+      <button class="chip" id="prio" aria-pressed="true">モデリング・リギングを上に表示</button>
+      <button class="chip" id="onlyPrio" aria-pressed="false">それだけ表示</button>
+    </div>
+  </div>
+</header>
+<main id="list"></main>
+<script>
+let all = [];
+const $ = id => document.getElementById(id);
+const esc = s => s.replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+
+function render() {
+  const kw = $("q").value.trim().toLowerCase();
+  const prioFirst = $("prio").getAttribute("aria-pressed") === "true";
+  const only = $("onlyPrio").getAttribute("aria-pressed") === "true";
+  let items = all.filter(a => (!kw || (a.title + a.summary + a.tags.join(" ")).toLowerCase().includes(kw)) && (!only || a.priority));
+  // 日付順は元データで済み。sortは安定なので優先記事だけ前に出る
+  if (prioFirst) items = items.slice().sort((a, b) => b.priority - a.priority);
+  $("list").innerHTML = items.length ? items.map(a =>
+    `<a class="item ${a.priority ? "pri" : ""}" href="${esc(a.link)}" target="_blank" rel="noopener">
+      ${a.priority ? '<span class="badge">モデリング・リギング関連</span>' : ""}
+      <div class="t">${esc(a.title)}</div>
+      <div class="m">${new Date(a.date).toLocaleDateString("ja-JP")}</div>
+      <div class="s">${esc(a.summary)}</div></a>`).join("")
+    : '<p class="empty">該当する記事がありません。キーワードを変えてみてください。</p>';
+}
+
+fetch("articles.json").then(r => r.json()).then(d => {
+  all = d;
+  $("updated").textContent = d.length ? `最新記事: ${new Date(d[0].date).toLocaleString("ja-JP")}` : "記事がまだありません";
+  render();
+}).catch(() => { $("updated").textContent = "articles.json を読み込めませんでした。fetch_feeds.py を実行してください。"; });
+
+$("q").addEventListener("input", render);
+for (const id of ["prio", "onlyPrio"]) $(id).addEventListener("click", e => {
+  const b = e.currentTarget; b.setAttribute("aria-pressed", b.getAttribute("aria-pressed") !== "true"); render();
+});
+</script>
+</body>
+</html>
