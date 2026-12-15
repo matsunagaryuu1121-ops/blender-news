@@ -1,1 +1,172 @@
-[]
+[
+ {
+  "title": "Behind the Scenes: The World Behind the GPU",
+  "link": "https://www.blendernation.com/2026/12/14/behind-the-scenes-the-world-behind-the-gpu/",
+  "date": "2026-12-14T16:00:22+00:00",
+  "summary": "Sysina built a miniature forest village around their own graphics card, with six small guardians watching over it. Here is how The World Behind the GPU came together. Introduction Hi everyone! I&#8217",
+  "tags": [
+   "Behind the Scenes"
+  ],
+  "priority": false
+ },
+ {
+  "title": "ProRender Cloud: GPU rendering for Blender Cycles artists and studios",
+  "link": "https://www.blendernation.com/2026/12/14/prorender-cloud-gpu-rendering-for-blender-cycles-artists-and-studios/",
+  "date": "2026-12-14T12:00:00+00:00",
+  "summary": "ProRender Cloud is a GPU render farm focused on Blender Cycles, founded by Daniel Hoss. A Blender add-on lets you submit and monitor renders without leaving Blender. Source",
+  "tags": [
+   "Render Farms"
+  ],
+  "priority": false
+ },
+ {
+  "title": "Add your own startup setups to Blender’s splash screen",
+  "link": "https://www.blendernation.com/2026/12/14/add-your-own-startup-setups-to-blenders-splash-screen/",
+  "date": "2026-12-14T08:00:00+00:00",
+  "summary": "Got a lighting rig or scene setup you keep reopening? Blender Made Easy shows how to add it to the splash screen as your own startup option, right next to General and Sculpting. Source",
+  "tags": [
+   "Videotutorials"
+  ],
+  "priority": true
+ },
+ {
+  "title": "Treets: procedural trees with wind, falling leaves and seasonal effects",
+  "link": "https://www.blendernation.com/2026/12/13/treets-procedural-trees-with-wind-falling-leaves-and-seasonal-effects/",
+  "date": "2026-12-13T16:00:00+00:00",
+  "summary": "Treets is a Blender add-on by Stache for generating varied trees, with controls for trunks, branches, roots and foliage. You can mix leaf types, use your own leaf and bark materials, and add wear, col",
+  "tags": [
+   "Add-ons"
+  ],
+  "priority": false
+ },
+ {
+  "title": "Blender.org User Story: a customised Blender workflow for game assets at Arrowhead",
+  "link": "https://www.blendernation.com/2026/12/13/blender-org-user-story-a-customised-blender-workflow-for-game-assets-at-arrowhead/",
+  "date": "2026-12-13T12:00:00+00:00",
+  "summary": "In a new Blender.org User Story, Christian Forsgren, concept artist at Arrowhead Game Studios, describes his personal approach to customising Blender for creating game assets, and walks through a case",
+  "tags": [
+   "3D News"
+  ],
+  "priority": false
+ },
+ {
+  "title": "Blender 5.3.1 released with 67 bug fixes",
+  "link": "https://www.blendernation.com/2026/12/13/blender-5-3-1-released-with-67-bug-fixes/",
+  "date": "2026-12-13T08:00:00+00:00",
+  "summary": "Blender 5.3.1 is out. This corrective release fixes 67 bugs in Blender 5.3, so it&#8217;s a recommended update for everyone on 5.3. The fixes include crashes on startup with the Vulkan backend on olde",
+  "tags": [
+   "Blender Foundation"
+  ],
+  "priority": false
+ },
+ {
+  "title": "LITHI: Procedural rocks, formations and cliffs for Blender",
+  "link": "https://www.blendernation.com/2026/12/12/lithi-procedural-rocks-formations-and-cliffs-for-blender/",
+  "date": "2026-12-12T20:00:00+00:00",
+  "summary": "LITHI is a procedural geology add-on for Blender 5.0 and up that generates rocks, formations and cliffs, with tools to turn them into finished game assets. Source",
+  "tags": [
+   "Add-ons"
+  ],
+  "priority": false
+ },
+ {
+  "title": "Snowy Adventure: CG Boost’s new Blender 3D art challenge",
+  "link": "https://www.blendernation.com/2026/12/12/snowy-adventure-cg-boosts-new-blender-3d-art-challenge/",
+  "date": "2026-12-12T16:00:00+00:00",
+  "summary": "CG Boost&#8217;s new beginner-friendly challenge is all about snow: road trips through snowy mountains, snowball battles, sled races or a snowman that comes to life. Make a 3D still render of your own",
+  "tags": [
+   "Contests"
+  ],
+  "priority": false
+ },
+ {
+  "title": "Best of Blender Artists: 2026-50",
+  "link": "https://www.blendernation.com/2026/12/12/best-of-blender-artists-2026-50/",
+  "date": "2026-12-12T12:00:32+00:00",
+  "summary": "Every week, hundreds of artists share their work on the Blender Artists forum. I&#8217;m putting some of the best work in the spotlight in a weekly post here on BlenderNation. Source",
+  "tags": [
+   "Images"
+  ],
+  "priority": false
+ },
+ {
+  "title": "Curve Sculpt 3D: Sculpt Along 3D Curves in Blender",
+  "link": "https://www.blendernation.com/2026/12/12/curve-sculpt-3d-sculpt-along-3d-curves-in-blender/",
+  "date": "2026-12-12T08:00:00+00:00",
+  "summary": "Mark Kingsnorth's Curve Sculpt 3D add-on lets you draw editable curves directly on a mesh and sculpt along them using Blender's native brushes. Source",
+  "tags": [
+   "Add-ons"
+  ],
+  "priority": true
+ },
+ {
+  "title": "From intact house to ruin with Geometry Nodes in Blender",
+  "link": "https://www.blendernation.com/2026/12/11/from-intact-house-to-ruin-with-geometry-nodes-in-blender/",
+  "date": "2026-12-11T20:00:00+00:00",
+  "summary": "Timberwright takes a half-timbered house from intact to ruined with the same Geometry Nodes generator in Blender. The houses have four wear stages, and the Damage Seed decides where a building breaks.",
+  "tags": [
+   "Add-ons"
+  ],
+  "priority": true
+ },
+ {
+  "title": "InfraCity Generator Demo",
+  "link": "https://www.blendernation.com/2026/12/11/infracity-generator-demo/",
+  "date": "2026-12-11T14:00:00+00:00",
+  "summary": "InfraCity Generator is a procedural city generator for Blender, built entirely with Geometry Nodes. Source",
+  "tags": [
+   "Add-ons"
+  ],
+  "priority": false
+ },
+ {
+  "title": "Polygraph: check your scene against real budgets and see exactly what to cut",
+  "link": "https://www.blendernation.com/2026/12/10/polygraph-check-your-scene-against-real-budgets-and-see-exactly-what-to-cut/",
+  "date": "2026-12-10T20:00:00+00:00",
+  "summary": "Polygraph, a Blender add-on from Duck Initiative, shows the vertex count a game engine will really import, live in the sidebar, and checks the scene against real platform budgets. Source",
+  "tags": [
+   "Add-ons"
+  ],
+  "priority": false
+ },
+ {
+  "title": "FaceKeys Check: free add-on that checks an avatar for VRChat’s face tracking keys",
+  "link": "https://www.blendernation.com/2026/12/10/facekeys-check-free-add-on-that-checks-an-avatar-for-vrchats-face-tracking-keys/",
+  "date": "2026-12-10T12:00:00+00:00",
+  "summary": "Meshwright released FaceKeys Check, a free Blender add-on that checks an avatar's shape keys against the face tracking keys VRChat expects. Source",
+  "tags": [
+   "Add-ons"
+  ],
+  "priority": true
+ },
+ {
+  "title": "Click Joints 0.1.4: smarter joint placement",
+  "link": "https://www.blendernation.com/2026/12/09/click-joints-0-1-4-smarter-joint-placement/",
+  "date": "2026-12-09T08:00:00+00:00",
+  "summary": "Click Joints 0.1.4 is out. The free add-on cuts printable ball joints into your figure where you click, and now places each joint in the middle of the limb. Source",
+  "tags": [
+   "Add-ons"
+  ],
+  "priority": false
+ },
+ {
+  "title": "Bento UV: Standalone GPU UV Unwrapper & Packer with a 1-Click Blender Bridge (Free Open Beta)",
+  "link": "https://www.blendernation.com/2026/12/08/bento-uv-standalone-gpu-uv-unwrapper-packer-with-a-1-click-blender-bridge-free-open-beta/",
+  "date": "2026-12-08T20:00:00+00:00",
+  "summary": "Bento UV is a standalone C++ GPU UV unwrapper and packer aimed at heavy meshes like dense 3D scans and Nanite geometry, where standard UV editors start choking. It comes with a Blender Live Bridge add",
+  "tags": [
+   "Add-ons"
+  ],
+  "priority": true
+ },
+ {
+  "title": "Fyr Baker: high to low poly texture baking inside Blender",
+  "link": "https://www.blendernation.com/2026/12/07/fyr-baker-high-to-low-poly-texture-baking-inside-blender/",
+  "date": "2026-12-07T20:00:00+00:00",
+  "summary": "Fyr Baker is a high to low poly texture baker that runs inside Blender. It bakes the detail of a high poly model into the textures of a low poly one, so the light mesh keeps the look of the heavy one.",
+  "tags": [
+   "Add-ons"
+  ],
+  "priority": true
+ }
+]
