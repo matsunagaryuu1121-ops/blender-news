@@ -3,6 +3,10 @@ on:
   schedule:
     - cron: "0 21 * * *"   # 日本時間の毎朝6時（UTCの21時）
   workflow_dispatch:
+    inputs:
+      pages:
+        description: "何ページ分さかのぼるか（普段は1。過去の記事を集めるときは20など）"
+        default: "1"
 permissions:
   contents: write
 jobs:
@@ -14,6 +18,7 @@ jobs:
         with: { python-version: "3.12" }
       - run: python fetch_feeds.py
         env:
+          BACKFILL_PAGES: ${{ github.event.inputs.pages || '1' }}
           NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
           SITE_URL: https://${{ github.repository_owner }}.github.io/${{ github.event.repository.name }}/
       - run: |
