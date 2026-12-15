@@ -31,6 +31,7 @@ main{max-width:720px;margin:auto;padding:4px 16px 40px}
 .s{color:var(--sub);font-size:.9rem}
 .badges{display:flex;gap:8px;font-size:.75rem;font-weight:700}
 .b1{color:var(--accent)}.b2{color:var(--blue)}
+#more{margin:14px 0}
 .empty{color:var(--sub);padding:24px 0}
 </style>
 </head>
@@ -56,6 +57,7 @@ const load = (k, d) => { try { return JSON.parse(localStorage.getItem(k)) ?? d; 
 const save = (k, v) => { try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) {} };
 
 let all = [];
+let limit = 50;   // 一度に表示する件数
 const fav = new Set(load("fav", [])), read = new Set(load("read", []));
 const opts = load("opts", {prio: true});          // チップの状態
 const chips = document.querySelectorAll(".chip");
@@ -74,7 +76,9 @@ function render() {
       && (!opts.fav || fav.has(a.link)) && (!opts.unread || !read.has(a.link));
   });
   if (opts.prio) items = items.slice().sort((a, b) => b.priority - a.priority);
-  $("list").innerHTML = items.length ? items.map(a => `
+  const total = items.length;
+  items = items.slice(0, limit);
+  $("list").innerHTML = (total ? `<p class="m">${total}件</p>` : "") + (items.length ? items.map(a => `
     <article class="item ${a.priority ? "pri" : ""} ${read.has(a.link) ? "read" : ""}">
       <button class="star ${fav.has(a.link) ? "on" : ""}" data-l="${esc(a.link)}" aria-label="お気に入り">${fav.has(a.link) ? "★" : "☆"}</button>
       <a href="${esc(a.link)}" target="_blank" rel="noopener" data-l="${esc(a.link)}">
@@ -85,10 +89,11 @@ function render() {
         <div class="s">${esc(a.summary_ja || a.summary)}</div>
       </a>
     </article>`).join("")
-    : '<p class="empty">該当する記事がありません。条件をゆるめてみてください。</p>';
+    : '<p class="empty">該当する記事がありません。条件をゆるめてみてください。</p>') + (total > limit ? `<button class="chip" id="more">もっと見る（残り${total - limit}件）</button>` : "");
 }
 
 $("list").addEventListener("click", e => {
+  if (e.target.id === "more") { limit += 50; render(); return; }
   const star = e.target.closest(".star");
   if (star) {
     const l = star.dataset.l;
@@ -99,9 +104,9 @@ $("list").addEventListener("click", e => {
   if (a) { read.add(a.dataset.l); save("read", [...read]); a.closest(".item").classList.add("read"); }
 });
 chips.forEach(c => c.addEventListener("click", () => {
-  opts[c.dataset.k] = !opts[c.dataset.k]; save("opts", opts); syncChips(); render();
+  opts[c.dataset.k] = !opts[c.dataset.k]; save("opts", opts); limit = 50; syncChips(); render();
 }));
-$("q").addEventListener("input", render);
+$("q").addEventListener("input", () => { limit = 50; render(); });
 
 fetch("articles.json").then(r => r.json()).then(d => {
   all = d;
