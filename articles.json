@@ -10,8 +10,8 @@
   "source": "BlenderNation",
   "is_addon": false,
   "priority": false,
-  "title_ja": "",
-  "summary_ja": ""
+  "title_ja": "舞台裏：GPUの背後にある世界",
+  "summary_ja": "Sysinaは、自社のグラフィックカードの周りにミニチュアの森の村を建設し、6体の小さな守護者がそれを見守っています。『The World Behind the GPU』がどのようにして生まれたのかをご紹介します。はじめにみなさん、こんにちは！私は"
  },
  {
   "title": "ProRender Cloud: GPU rendering for Blender Cycles artists and studios",
@@ -24,8 +24,8 @@
   "source": "BlenderNation",
   "is_addon": true,
   "priority": false,
-  "title_ja": "",
-  "summary_ja": ""
+  "title_ja": "ProRender Cloud：Blender Cyclesのアーティストやスタジオ向けのGPUレンダリング",
+  "summary_ja": "ProRender Cloudは、Daniel Hoss氏が設立した、Blender Cyclesに特化したGPUレンダーファームです。Blenderのアドオンを使用すると、Blenderを離れることなくレンダリングを送信して監視できます。出典"
  },
  {
   "title": "Add your own startup setups to Blender’s splash screen",
@@ -38,8 +38,8 @@
   "source": "BlenderNation",
   "is_addon": false,
   "priority": true,
-  "title_ja": "",
-  "summary_ja": ""
+  "title_ja": "Blenderのスプラッシュスクリーンに独自の起動設定を追加する",
+  "summary_ja": "何度も開き直すようなライティングリグやシーン設定がありますか？Blender Made Easyでは、[General]と[Sculpting]のすぐ隣に、独自の起動オプションとしてスプラッシュスクリーンに追加する方法を紹介しています。ソース"
  },
  {
   "title": "Treets: procedural trees with wind, falling leaves and seasonal effects",
@@ -52,8 +52,8 @@
   "source": "BlenderNation",
   "is_addon": true,
   "priority": false,
-  "title_ja": "",
-  "summary_ja": ""
+  "title_ja": "Treets：風、落ち葉、季節の効果を備えたプロシージャルツリー",
+  "summary_ja": "Treetsは、Stacheが開発したBlenderのアドオンで、幹、枝、根、葉をコントロールしてさまざまな木を生成できます。葉の種類を混ぜたり、独自の葉や樹皮の素材を使用したり、摩耗や色を追加したりできます。"
  },
  {
   "title": "Blender.org User Story: a customised Blender workflow for game assets at Arrowhead",
@@ -66,8 +66,8 @@
   "source": "BlenderNation",
   "is_addon": false,
   "priority": false,
-  "title_ja": "",
-  "summary_ja": ""
+  "title_ja": "Blender.orgユーザー事例：Arrowheadにおけるゲームアセット用のカスタマイズされたBlenderワークフロー",
+  "summary_ja": "新しいBlender.orgのユーザーストーリーで、Arrowhead Game StudiosのコンセプトアーティストであるChristian Forsgren氏が、ゲームアセットを作成するためのBlenderのカスタマイズに対する個人的なアプローチについて説明し、事例を紹介しています。"
  },
  {
   "title": "Blender 5.3.1 released with 67 bug fixes",
@@ -80,8 +80,8 @@
   "source": "BlenderNation",
   "is_addon": false,
   "priority": false,
-  "title_ja": "",
-  "summary_ja": ""
+  "title_ja": "Blender 5.3.1が67件のバグ修正とともにリリースされました",
+  "summary_ja": "Blender 5.3.1がリリースされました。この修正リリースでは、Blender 5.3の67件のバグが修正されているため、5.3をご利用のすべての方にアップデートを推奨します。修正には、古いVulkanバックエンドを使用した起動時のクラッシュが含まれます。"
  },
  {
   "title": "LITHI: Procedural rocks, formations and cliffs for Blender",
@@ -94,8 +94,8 @@
   "source": "BlenderNation",
   "is_addon": true,
   "priority": false,
-  "title_ja": "",
-  "summary_ja": ""
+  "title_ja": "LITHI：Blender用のプロシージャルな岩、地層、崖",
+  "summary_ja": "LITHIは、Blender 5.0以降用の手続き型地質アドオンで、岩石、地層、崖を生成し、それらを完成したゲームアセットに変えるツールを備えています。ソース"
  },
  {
   "title": "Snowy Adventure: CG Boost’s new Blender 3D art challenge",
@@ -108,8 +108,8 @@
   "source": "BlenderNation",
   "is_addon": false,
   "priority": false,
-  "title_ja": "",
-  "summary_ja": ""
+  "title_ja": "スノーアドベンチャー：CG Boostの新しいBlender 3Dアートチャレンジ",
+  "summary_ja": "CG Boostの新しい初心者向けチャレンジは、雪がテーマです。雪山を走るドライブ、雪合戦、そりレース、あるいは動き出す雪だるまなどです。自分だけの3D静止画レンダリングを作成しましょう"
  },
  {
   "title": "Best of Blender Artists: 2026-50",
@@ -122,8 +122,8 @@
   "source": "BlenderNation",
   "is_addon": false,
   "priority": false,
-  "title_ja": "",
-  "summary_ja": ""
+  "title_ja": "Blenderアーティストのベスト作品：2026～50年",
+  "summary_ja": "毎週、何百人ものアーティストがBlender Artistsフォーラムで作品を共有しています。ここでは、BlenderNationの週間記事で、最高の作品のいくつかを紹介しています。ソース"
  },
  {
   "title": "Curve Sculpt 3D: Sculpt Along 3D Curves in Blender",
@@ -136,8 +136,8 @@
   "source": "BlenderNation",
   "is_addon": true,
   "priority": true,
-  "title_ja": "",
-  "summary_ja": ""
+  "title_ja": "Curve Sculpt 3D：Blenderで3Dカーブに沿ってスカルプト",
+  "summary_ja": "Mark Kingsnorth氏のCurve Sculpt 3Dアドオンを使用すると、メッシュ上に直接編集可能な曲線を描き、Blenderのネイティブブラシを使用してその曲線を沿ってスカルプトできます。出典"
  },
  {
   "title": "From intact house to ruin with Geometry Nodes in Blender",
@@ -150,8 +150,8 @@
   "source": "BlenderNation",
   "is_addon": true,
   "priority": true,
-  "title_ja": "",
-  "summary_ja": ""
+  "title_ja": "Blenderのジオメトリノードを使って無傷の家を廃墟に",
+  "summary_ja": "Timberwrightは、Blenderの同じジオメトリノードジェネレーターを使用して、木骨造りの家を無傷の状態から廃墟の状態へと変化させます。家屋には4段階の劣化段階があり、Damage Seedが建物の破損箇所を決定します。"
  },
  {
   "title": "InfraCity Generator Demo",
@@ -164,8 +164,8 @@
   "source": "BlenderNation",
   "is_addon": true,
   "priority": false,
-  "title_ja": "",
-  "summary_ja": ""
+  "title_ja": "InfraCityジェネレーターデモ",
+  "summary_ja": "InfraCity Generatorは、ジオメトリノードのみを使用して構築された、Blender用のプロシージャル都市ジェネレーターです。出典"
  },
  {
   "title": "Material Lighting Nodes: Taking Control of Light in EEVEE",
@@ -179,8 +179,8 @@
   "source": "Blender Developers",
   "is_addon": false,
   "priority": false,
-  "title_ja": "",
-  "summary_ja": ""
+  "title_ja": "マテリアルライティングノード：EEVEEでライティングをコントロールする",
+  "summary_ja": "EEVEEでは、NPRワークフローのシェーディングを完全に芸術的にコントロールできる新機能が導入されました。"
  },
  {
   "title": "Polygraph: check your scene against real budgets and see exactly what to cut",
@@ -193,8 +193,8 @@
   "source": "BlenderNation",
   "is_addon": true,
   "priority": false,
-  "title_ja": "",
-  "summary_ja": ""
+  "title_ja": "Polygraph：実際の予算と比較してシーンを確認し、何をカットすべきかを正確に把握できます",
+  "summary_ja": "Duck InitiativeのBlenderアドオンであるPolygraphは、ゲームエンジンが実際にインポートする頂点数をサイドバーにリアルタイムで表示し、実際のプラットフォームの予算に対してシーンをチェックします。出典"
  },
  {
   "title": "FaceKeys Check: free add-on that checks an avatar for VRChat’s face tracking keys",
@@ -207,8 +207,8 @@
   "source": "BlenderNation",
   "is_addon": true,
   "priority": true,
-  "title_ja": "",
-  "summary_ja": ""
+  "title_ja": "FaceKeys Check：VRChatのフェイストラッキングキーの有無をアバターで確認する無料のアドオン",
+  "summary_ja": "Meshwrightが、アバターのシェイプキーをVRChatが想定するフェイストラッキングキーと照合する無料のBlenderアドオン「FaceKeys Check」をリリースしました。出典"
  },
  {
   "title": "Click Joints 0.1.4: smarter joint placement",
@@ -221,8 +221,8 @@
   "source": "BlenderNation",
   "is_addon": true,
   "priority": false,
-  "title_ja": "",
-  "summary_ja": ""
+  "title_ja": "Click Joints 0.1.4：よりスマートなジョイント配置",
+  "summary_ja": "Click Joints 0.1.4がリリースされました。この無料のアドオンは、クリックした場所にプリント可能なボールジョイントをフィギュアに切り込み、各ジョイントを四肢の中央に配置します。ソース"
  },
  {
   "title": "Bento UV: Standalone GPU UV Unwrapper & Packer with a 1-Click Blender Bridge (Free Open Beta)",
@@ -235,8 +235,8 @@
   "source": "BlenderNation",
   "is_addon": true,
   "priority": true,
-  "title_ja": "",
-  "summary_ja": ""
+  "title_ja": "Bento UV：ワンクリックBlender Bridgeを備えたスタンドアロンGPU UVアンラップ＆パッカー（無料オープンベータ版）",
+  "summary_ja": "Bento UVは、スタンドアロンのC++ GPU UVアンラップ＆パッカーで、高密度3DスキャンやNaniteジオメトリのような、標準的なUVエディターでは処理が困難になるような重いメッシュを対象としています。Blender Live Bridgeアドオンが付属しています。"
  },
  {
   "title": "Fyr Baker: high to low poly texture baking inside Blender",
@@ -249,8 +249,8 @@
   "source": "BlenderNation",
   "is_addon": true,
   "priority": true,
-  "title_ja": "",
-  "summary_ja": ""
+  "title_ja": "Fyr Baker：Blender内でハイポリからローポリへのテクスチャベイク",
+  "summary_ja": "Fyr Bakerは、Blender内で実行されるハイポリからローポリへのテクスチャベイクツールです。ハイポリモデルのディテールをローポリモデルのテクスチャにベイクするため、軽いメッシュでも重いメッシュの外観を維持できます。"
  },
  {
   "title": "Blender on Tablet: Path to Release",
@@ -264,8 +264,8 @@
   "source": "Blender Developers",
   "is_addon": false,
   "priority": false,
-  "title_ja": "",
-  "summary_ja": ""
+  "title_ja": "タブレット版Blender：リリースまでの道のり",
+  "summary_ja": "2026年10月、Blender HQは1週間のワークショップを開催し、タブレットプロジェクトを始動させるために必要なステップを明確にしました。"
  },
  {
   "title": "Project Setup: What’s In and What’s Next",
@@ -280,8 +280,8 @@
   "source": "Blender Developers",
   "is_addon": false,
   "priority": false,
-  "title_ja": "",
-  "summary_ja": ""
+  "title_ja": "プロジェクトの設定: 含まれる内容と今後の流れ",
+  "summary_ja": "Blender 5.3では、同じプロジェクトに属する.blendファイル用の共有環境である「プロジェクト設定」が導入されました。"
  },
  {
   "title": "Layered Actions Workshop: September 2026",
@@ -296,8 +296,8 @@
   "source": "Blender Developers",
   "is_addon": false,
   "priority": true,
-  "title_ja": "",
-  "summary_ja": ""
+  "title_ja": "段階的アクションに関するワークショップ：2026年9月",
+  "summary_ja": "9月にアニメーション＆リギングモジュールが主催したワークショップの成果についてお読みください。"
  },
  {
   "title": "Splatting the Gaussians into Blender",
@@ -313,8 +313,8 @@
   "source": "Blender Developers",
   "is_addon": false,
   "priority": false,
-  "title_ja": "",
-  "summary_ja": ""
+  "title_ja": "ガウス分布をBlenderにスプラッティングする",
+  "summary_ja": "Blenderにおけるガウシアン・スプラッティングのサポートの初期実装と、このプロジェクトの今後の開発計画についてご紹介します。"
  },
  {
   "title": "BCON26 Talks by Blender Developers",
@@ -328,8 +328,8 @@
   "source": "Blender Developers",
   "is_addon": false,
   "priority": false,
-  "title_ja": "",
-  "summary_ja": ""
+  "title_ja": "BCON26 Blender開発者によるトーク",
+  "summary_ja": "今年の主要なBlenderイベントが終了したので、Blender開発者によるプレゼンテーションを振り返る時が来ました。"
  },
  {
   "title": "Geometry Nodes Workshop: September 2026",
@@ -342,8 +342,8 @@
   "source": "Blender Developers",
   "is_addon": false,
   "priority": false,
-  "title_ja": "",
-  "summary_ja": ""
+  "title_ja": "ジオメトリノードワークショップ：2026年9月",
+  "summary_ja": "9月にBlender本社で行われた大規模なジオメトリノードワークショップのまとめ。"
  },
  {
   "title": "Small Teams, Ambitious Projects",
@@ -356,8 +356,8 @@
   "source": "Blender Developers",
   "is_addon": false,
   "priority": false,
-  "title_ja": "",
-  "summary_ja": ""
+  "title_ja": "小規模なチーム、野心的なプロジェクト",
+  "summary_ja": "今後2年間のBlender開発の戦略目標の概要をいち早くご紹介します。"
  },
  {
   "title": "Geometry Nodes Physics",
@@ -372,8 +372,8 @@
   "source": "Blender Developers",
   "is_addon": false,
   "priority": false,
-  "title_ja": "",
-  "summary_ja": ""
+  "title_ja": "ジオメトリノードの物理演算",
+  "summary_ja": "Blender 5.2 LTS以降のジオメトリノードの物理演算。"
  },
  {
   "title": "Remote Asset Libraries",
@@ -386,7 +386,7 @@
   "source": "Blender Developers",
   "is_addon": false,
   "priority": false,
-  "title_ja": "",
-  "summary_ja": ""
+  "title_ja": "リモートアセットライブラリ",
+  "summary_ja": "オンラインで保存されているアセットを閲覧し、必要なときにのみダウンロードします。"
  }
 ]
