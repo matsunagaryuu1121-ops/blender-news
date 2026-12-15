@@ -7,7 +7,11 @@
   "tags": [
    "Behind the Scenes"
   ],
-  "priority": false
+  "source": "BlenderNation",
+  "is_addon": false,
+  "priority": false,
+  "title_ja": "",
+  "summary_ja": ""
  },
  {
   "title": "ProRender Cloud: GPU rendering for Blender Cycles artists and studios",
@@ -17,7 +21,11 @@
   "tags": [
    "Render Farms"
   ],
-  "priority": false
+  "source": "BlenderNation",
+  "is_addon": true,
+  "priority": false,
+  "title_ja": "",
+  "summary_ja": ""
  },
  {
   "title": "Add your own startup setups to Blender’s splash screen",
@@ -27,7 +35,11 @@
   "tags": [
    "Videotutorials"
   ],
-  "priority": true
+  "source": "BlenderNation",
+  "is_addon": false,
+  "priority": true,
+  "title_ja": "",
+  "summary_ja": ""
  },
  {
   "title": "Treets: procedural trees with wind, falling leaves and seasonal effects",
@@ -37,7 +49,11 @@
   "tags": [
    "Add-ons"
   ],
-  "priority": false
+  "source": "BlenderNation",
+  "is_addon": true,
+  "priority": false,
+  "title_ja": "",
+  "summary_ja": ""
  },
  {
   "title": "Blender.org User Story: a customised Blender workflow for game assets at Arrowhead",
@@ -47,7 +63,11 @@
   "tags": [
    "3D News"
   ],
-  "priority": false
+  "source": "BlenderNation",
+  "is_addon": false,
+  "priority": false,
+  "title_ja": "",
+  "summary_ja": ""
  },
  {
   "title": "Blender 5.3.1 released with 67 bug fixes",
@@ -57,7 +77,11 @@
   "tags": [
    "Blender Foundation"
   ],
-  "priority": false
+  "source": "BlenderNation",
+  "is_addon": false,
+  "priority": false,
+  "title_ja": "",
+  "summary_ja": ""
  },
  {
   "title": "LITHI: Procedural rocks, formations and cliffs for Blender",
@@ -67,7 +91,11 @@
   "tags": [
    "Add-ons"
   ],
-  "priority": false
+  "source": "BlenderNation",
+  "is_addon": true,
+  "priority": false,
+  "title_ja": "",
+  "summary_ja": ""
  },
  {
   "title": "Snowy Adventure: CG Boost’s new Blender 3D art challenge",
@@ -77,7 +105,11 @@
   "tags": [
    "Contests"
   ],
-  "priority": false
+  "source": "BlenderNation",
+  "is_addon": false,
+  "priority": false,
+  "title_ja": "",
+  "summary_ja": ""
  },
  {
   "title": "Best of Blender Artists: 2026-50",
@@ -87,7 +119,11 @@
   "tags": [
    "Images"
   ],
-  "priority": false
+  "source": "BlenderNation",
+  "is_addon": false,
+  "priority": false,
+  "title_ja": "",
+  "summary_ja": ""
  },
  {
   "title": "Curve Sculpt 3D: Sculpt Along 3D Curves in Blender",
@@ -97,7 +133,11 @@
   "tags": [
    "Add-ons"
   ],
-  "priority": true
+  "source": "BlenderNation",
+  "is_addon": true,
+  "priority": true,
+  "title_ja": "",
+  "summary_ja": ""
  },
  {
   "title": "From intact house to ruin with Geometry Nodes in Blender",
@@ -107,7 +147,11 @@
   "tags": [
    "Add-ons"
   ],
-  "priority": true
+  "source": "BlenderNation",
+  "is_addon": true,
+  "priority": true,
+  "title_ja": "",
+  "summary_ja": ""
  },
  {
   "title": "InfraCity Generator Demo",
@@ -117,7 +161,26 @@
   "tags": [
    "Add-ons"
   ],
-  "priority": false
+  "source": "BlenderNation",
+  "is_addon": true,
+  "priority": false,
+  "title_ja": "",
+  "summary_ja": ""
+ },
+ {
+  "title": "Material Lighting Nodes: Taking Control of Light in EEVEE",
+  "link": "https://code.blender.org/2026/12/material-lighting-nodes-eevee/",
+  "date": "2026-12-11T11:24:41+00:00",
+  "summary": "EEVEE introduces a new feature for total artistic control over shading in NPR workflows.",
+  "tags": [
+   "General Development",
+   "Eevee"
+  ],
+  "source": "Blender Developers",
+  "is_addon": false,
+  "priority": false,
+  "title_ja": "",
+  "summary_ja": ""
  },
  {
   "title": "Polygraph: check your scene against real budgets and see exactly what to cut",
@@ -127,7 +190,11 @@
   "tags": [
    "Add-ons"
   ],
-  "priority": false
+  "source": "BlenderNation",
+  "is_addon": true,
+  "priority": false,
+  "title_ja": "",
+  "summary_ja": ""
  },
  {
   "title": "FaceKeys Check: free add-on that checks an avatar for VRChat’s face tracking keys",
@@ -137,7 +204,11 @@
   "tags": [
    "Add-ons"
   ],
-  "priority": true
+  "source": "BlenderNation",
+  "is_addon": true,
+  "priority": true,
+  "title_ja": "",
+  "summary_ja": ""
  },
  {
   "title": "Click Joints 0.1.4: smarter joint placement",
@@ -147,7 +218,11 @@
   "tags": [
    "Add-ons"
   ],
-  "priority": false
+  "source": "BlenderNation",
+  "is_addon": true,
+  "priority": false,
+  "title_ja": "",
+  "summary_ja": ""
  },
  {
   "title": "Bento UV: Standalone GPU UV Unwrapper & Packer with a 1-Click Blender Bridge (Free Open Beta)",
@@ -157,7 +232,11 @@
   "tags": [
    "Add-ons"
   ],
-  "priority": true
+  "source": "BlenderNation",
+  "is_addon": true,
+  "priority": true,
+  "title_ja": "",
+  "summary_ja": ""
  },
  {
   "title": "Fyr Baker: high to low poly texture baking inside Blender",
@@ -167,6 +246,147 @@
   "tags": [
    "Add-ons"
   ],
-  "priority": true
+  "source": "BlenderNation",
+  "is_addon": true,
+  "priority": true,
+  "title_ja": "",
+  "summary_ja": ""
+ },
+ {
+  "title": "Blender on Tablet: Path to Release",
+  "link": "https://code.blender.org/2026/11/tablet-path-to-release/",
+  "date": "2026-11-18T12:45:12+00:00",
+  "summary": "In October 2026, Blender HQ hosted a week-long workshop to define the steps needed to get the tablet project out the door.",
+  "tags": [
+   "General Development",
+   "Design"
+  ],
+  "source": "Blender Developers",
+  "is_addon": false,
+  "priority": false,
+  "title_ja": "",
+  "summary_ja": ""
+ },
+ {
+  "title": "Project Setup: What’s In and What’s Next",
+  "link": "https://code.blender.org/2026/11/project-setup-whats-in-and-whats-next/",
+  "date": "2026-11-13T14:07:13+00:00",
+  "summary": "Blender 5.3 introduces Project Setup, a shared environment for .blend files that belong to the same project.",
+  "tags": [
+   "General Development",
+   "blender 5.3",
+   "Design"
+  ],
+  "source": "Blender Developers",
+  "is_addon": false,
+  "priority": false,
+  "title_ja": "",
+  "summary_ja": ""
+ },
+ {
+  "title": "Layered Actions Workshop: September 2026",
+  "link": "https://code.blender.org/2026/11/layered-actions-workshop-september-2026/",
+  "date": "2026-11-03T10:37:30+00:00",
+  "summary": "Read about the outcomes of the workshop organised by Animation &#038; Rigging module this September.",
+  "tags": [
+   "Animation/Rigging",
+   "General Development",
+   "Design"
+  ],
+  "source": "Blender Developers",
+  "is_addon": false,
+  "priority": true,
+  "title_ja": "",
+  "summary_ja": ""
+ },
+ {
+  "title": "Splatting the Gaussians into Blender",
+  "link": "https://code.blender.org/2026/10/splatting-the-gaussians-into-blender/",
+  "date": "2026-10-30T13:18:52+00:00",
+  "summary": "Learn about the initial implementation of Gaussian splatting support in Blender and future development plans for this project.",
+  "tags": [
+   "General Development",
+   "blender 5.3",
+   "cycles",
+   "Eevee"
+  ],
+  "source": "Blender Developers",
+  "is_addon": false,
+  "priority": false,
+  "title_ja": "",
+  "summary_ja": ""
+ },
+ {
+  "title": "BCON26 Talks by Blender Developers",
+  "link": "https://code.blender.org/2026/10/bcon26-talks-by-blender-developers/",
+  "date": "2026-10-14T12:26:59+00:00",
+  "summary": "Now that the main Blender event the year is over, it's time to catch up on presentations by Blender developers.",
+  "tags": [
+   "General Development",
+   "General Updates"
+  ],
+  "source": "Blender Developers",
+  "is_addon": false,
+  "priority": false,
+  "title_ja": "",
+  "summary_ja": ""
+ },
+ {
+  "title": "Geometry Nodes Workshop: September 2026",
+  "link": "https://code.blender.org/2026/10/geometry-nodes-workshop-september-2026/",
+  "date": "2026-10-05T14:29:39+00:00",
+  "summary": "Recap of the extensive Geometry Nodes workshop that was conducted in Blender HQ this September.",
+  "tags": [
+   "General Development"
+  ],
+  "source": "Blender Developers",
+  "is_addon": false,
+  "priority": false,
+  "title_ja": "",
+  "summary_ja": ""
+ },
+ {
+  "title": "Small Teams, Ambitious Projects",
+  "link": "https://code.blender.org/2026/09/small-teams-ambitious-projects/",
+  "date": "2026-09-10T15:56:53+00:00",
+  "summary": "A first-look overview of Blender development's strategic targets for the next two years.",
+  "tags": [
+   "General Development"
+  ],
+  "source": "Blender Developers",
+  "is_addon": false,
+  "priority": false,
+  "title_ja": "",
+  "summary_ja": ""
+ },
+ {
+  "title": "Geometry Nodes Physics",
+  "link": "https://code.blender.org/2026/07/geometry-nodes-physics/",
+  "date": "2026-07-30T14:52:49+00:00",
+  "summary": "Geometry Nodes Physics in Blender 5.2 LTS and beyond.",
+  "tags": [
+   "General Development",
+   "geometry nodes",
+   "physics"
+  ],
+  "source": "Blender Developers",
+  "is_addon": false,
+  "priority": false,
+  "title_ja": "",
+  "summary_ja": ""
+ },
+ {
+  "title": "Remote Asset Libraries",
+  "link": "https://code.blender.org/2026/07/remote-asset-libraries/",
+  "date": "2026-07-22T12:26:48+00:00",
+  "summary": "Browse assets stored online and download them only when needed.",
+  "tags": [
+   "General Development"
+  ],
+  "source": "Blender Developers",
+  "is_addon": false,
+  "priority": false,
+  "title_ja": "",
+  "summary_ja": ""
  }
 ]
