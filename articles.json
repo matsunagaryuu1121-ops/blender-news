@@ -1,5 +1,47 @@
 [
  {
+  "title": "Testing New Boolean Tools Coming to Blender 5.4 Grease Pencil (Developers Need Our Feedback)",
+  "link": "https://www.blendernation.com/2026/12/16/testing-new-boolean-tools-coming-to-blender-5-4-grease-pencil-developers-need-our-feedback/",
+  "date": "2026-12-16T08:00:00+00:00",
+  "summary": "Four experimental Boolean features are in development for Grease Pencil in Blender 5.4 Alpha. Mumu Mundo walks through all of them, and the developers are asking for feedback. Source",
+  "tags": [
+   "Videotutorials"
+  ],
+  "source": "BlenderNation",
+  "is_addon": false,
+  "priority": true,
+  "title_ja": "Blender 5.4 グリース ペンシルに追加される新しいブール ツールのテスト (開発者はフィードバックが必要です)",
+  "summary_ja": "Blender 5.4 Alpha のグリース ペンシル用に 4 つの実験的なブール機能が開発中です。 Mumu Mundo はそれらすべてを詳しく調べ、開発者はフィードバックを求めています。ソース"
+ },
+ {
+  "title": "Blender After: an After Effects-style motion graphics add-on for Blender",
+  "link": "https://www.blendernation.com/2026/12/15/blender-after-an-after-effects-style-motion-graphics-add-on-for-blender/",
+  "date": "2026-12-15T20:00:00+00:00",
+  "summary": "After his Houdini and Substance Painter clones, blendereverything now brings After Effects into Blender. Blender After adds a full motion graphics workspace with layers, shapes, mattes and effects. An",
+  "tags": [
+   "Add-ons"
+  ],
+  "source": "BlenderNation",
+  "is_addon": true,
+  "priority": false,
+  "title_ja": "Blender After: Blender 用の After Effects スタイルのモーション グラフィックス アドオン",
+  "summary_ja": "Houdini と Substance Painter のクローンを作成した後、blendereverything は After Effects を Blender に導入しました。 Blender After は、レイヤー、シェイプ、マット、エフェクトを備えたフル モーション グラフィックス ワークスペースを追加します。アン"
+ },
+ {
+  "title": "Blender Survey 2026: the results are in",
+  "link": "https://www.blendernation.com/2026/12/15/blender-survey-2026-the-results-are-in/",
+  "date": "2026-12-15T16:00:00+00:00",
+  "summary": "The results of the Blender Survey 2026 are online. More than 6,400 people shared their experiences and ideas for making Blender better, and the results page lets you explore the answers. Explore the B",
+  "tags": [
+   "3D News"
+  ],
+  "source": "BlenderNation",
+  "is_addon": false,
+  "priority": false,
+  "title_ja": "Blender Survey 2026: 結果は次のとおりです。",
+  "summary_ja": "Blender Survey 2026 の結果はオンラインで公開されています。 6,400 人を超える人々が、Blender をより良くするための経験やアイデアを共有しており、結果ページではその答えを調べることができます。 B を探索する"
+ },
+ {
   "title": "Behind the Scenes: The World Behind the GPU",
   "link": "https://www.blendernation.com/2026/12/14/behind-the-scenes-the-world-behind-the-gpu/",
   "date": "2026-12-14T16:00:22+00:00",
