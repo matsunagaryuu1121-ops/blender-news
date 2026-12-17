@@ -1,5 +1,33 @@
 [
  {
+  "title": "Superhive and CG Cookie Launch Gift Cards for Blender Artists",
+  "link": "https://www.blendernation.com/2026/12/16/superhive-and-cg-cookie-launch-gift-cards-for-blender-artists/",
+  "date": "2026-12-16T21:20:09+00:00",
+  "summary": "Autotroph, the team behind Superhive and CG Cookie, has launched two new ways to give Blender artists tools and training this holiday season. Source",
+  "tags": [
+   "3D News"
+  ],
+  "source": "BlenderNation",
+  "is_addon": false,
+  "priority": false,
+  "title_ja": "",
+  "summary_ja": ""
+ },
+ {
+  "title": "WHIK Studio: a free node-based compositor with a live Blender link and 3D Gaussian Splatting",
+  "link": "https://www.blendernation.com/2026/12/16/whik-studio-a-free-node-based-compositor-with-a-live-blender-link-and-3d-gaussian-splatting/",
+  "date": "2026-12-16T16:00:00+00:00",
+  "summary": "WHIK Studio is a free node-based compositor with a live bridge to Blender: two nodes, BlenderLive and BlenderPasses, pull a running Blender session straight into the comp, so you don't have to export ",
+  "tags": [
+   "Toolbox"
+  ],
+  "source": "BlenderNation",
+  "is_addon": false,
+  "priority": false,
+  "title_ja": "",
+  "summary_ja": ""
+ },
+ {
   "title": "Testing New Boolean Tools Coming to Blender 5.4 Grease Pencil (Developers Need Our Feedback)",
   "link": "https://www.blendernation.com/2026/12/16/testing-new-boolean-tools-coming-to-blender-5-4-grease-pencil-developers-need-our-feedback/",
   "date": "2026-12-16T08:00:00+00:00",
