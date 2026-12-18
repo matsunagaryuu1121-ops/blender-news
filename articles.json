@@ -1,5 +1,64 @@
 [
  {
+  "title": "Koshizu Trees 1.0.1: Japanese garden trees for Blender, with five evergreens coming free in v1.1",
+  "link": "https://www.blendernation.com/2026/12/17/koshizu-trees-1-0-1-japanese-garden-trees-for-blender-with-five-evergreens-coming-free-in-v1-1/",
+  "date": "2026-12-17T20:00:00+00:00",
+  "summary": "Koshizu Space released Koshizu Trees 1.0.1, an update to its procedural Geometry Nodes add-on for Japanese garden trees, and announced five free evergreens for v1.1. Source",
+  "tags": [
+   "Add-ons"
+  ],
+  "source": "BlenderNation",
+  "is_addon": true,
+  "priority": false,
+  "title_ja": "Koshizu Trees 1.0.1：Blender用の日本庭園の木々。v1.1では常緑樹5種が無料で提供されます。",
+  "summary_ja": "Koshizu Spaceが、日本庭園の木々を扱うプロシージャルなジオメトリノードアドオンのアップデートとなるKoshizu Trees 1.0.1をリリースし、v1.1で5種類の常緑樹を無料で提供することを発表しました。ソース"
+ },
+ {
+  "title": "Sky Forge: Free Browser Studio for 4K/8K Procedural Space HDRIs and Clean Blender 5.3 Cycles Lighting",
+  "link": "https://www.blendernation.com/2026/12/17/sky-forge-free-browser-studio-for-4k-8k-procedural-space-hdris-and-clean-blender-5-3-cycles-lighting/",
+  "date": "2026-12-17T12:00:00+00:00",
+  "summary": "Sky Forge by Oddwave Lab is a free browser tool that generates physically lit orbital space skies and exports a ready-to-import lighting kit for Cycles. Source",
+  "tags": [
+   "Add-ons"
+  ],
+  "source": "BlenderNation",
+  "is_addon": true,
+  "priority": false,
+  "title_ja": "Sky Forge：4K/8KプロシージャルスペースHDRIとクリーンなBlender 5.3 Cyclesライティングのための無料ブラウザスタジオ",
+  "summary_ja": "Oddwave LabのSky Forgeは、物理的に照らされた軌道空間の空を生成し、Cycles用のインポート準備が整ったライティングキットをエクスポートする無料のブラウザツールです。出典"
+ },
+ {
+  "title": "Story Tools: Hybrid Approach to Storyboards in Blender",
+  "link": "https://code.blender.org/2026/12/story-tools/",
+  "date": "2026-12-17T10:55:41+00:00",
+  "summary": "Read about what Story Tools are, what workflows they offer and where this project is heading next.",
+  "tags": [
+   "General Development",
+   "grease pencil",
+   "story tools",
+   "VSE"
+  ],
+  "source": "Blender Developers",
+  "is_addon": false,
+  "priority": false,
+  "title_ja": "ストーリーツール：Blenderのストーリーボードに対するハイブリッドアプローチ",
+  "summary_ja": "ストーリーツールの概要、提供されるワークフロー、このプロジェクトの今後の方向性についてお読みください。"
+ },
+ {
+  "title": "Material Lighting Nodes: full control over light in EEVEE",
+  "link": "https://www.blendernation.com/2026/12/17/material-lighting-nodes-full-control-over-light-in-eevee/",
+  "date": "2026-12-17T08:00:00+00:00",
+  "summary": "Physically based rendering made photorealism easy, but it got in the way of stylized, non-photorealistic looks. EEVEE&#8217;s new Material Lighting nodes fix that: instead of a BSDF deciding how light",
+  "tags": [
+   "Blender Development"
+  ],
+  "source": "BlenderNation",
+  "is_addon": false,
+  "priority": false,
+  "title_ja": "マテリアルライティングノード：EEVEEでのライティングを完全にコントロール",
+  "summary_ja": "物理ベースレンダリングによりフォトリアリズムは容易になりましたが、スタイリッシュな非フォトリアリスティックな外観の妨げとなりました。EEVEEの新しいマテリアルライティングノードがそれを解決します。BSDFが光の当たり方を決める代わりに、"
+ },
+ {
   "title": "Superhive and CG Cookie Launch Gift Cards for Blender Artists",
   "link": "https://www.blendernation.com/2026/12/16/superhive-and-cg-cookie-launch-gift-cards-for-blender-artists/",
   "date": "2026-12-16T21:20:09+00:00",
@@ -10,8 +69,8 @@
   "source": "BlenderNation",
   "is_addon": false,
   "priority": false,
-  "title_ja": "",
-  "summary_ja": ""
+  "title_ja": "SuperhiveとCG CookieがBlenderアーティスト向けギフトカードを発売",
+  "summary_ja": "SuperhiveとCG Cookieを手がけるAutotrophが、このホリデーシーズンにBlenderアーティストにツールとトレーニングを提供する2つの新しい方法を発表しました。出典"
  },
  {
   "title": "WHIK Studio: a free node-based compositor with a live Blender link and 3D Gaussian Splatting",
@@ -24,8 +83,8 @@
   "source": "BlenderNation",
   "is_addon": false,
   "priority": false,
-  "title_ja": "",
-  "summary_ja": ""
+  "title_ja": "WHIK Studio：Blenderとのライブリンクと3Dガウシアン・スプラッティングを備えた無料のノードベースコンポジター",
+  "summary_ja": "WHIK Studioは、Blenderへのライブブリッジを備えた無料のノードベースのコンポジターです。BlenderLiveとBlenderPassesの2つのノードが、実行中のBlenderセッションをコンポジットに直接取り込むため、エクスポートする必要がありません。"
  },
  {
   "title": "Testing New Boolean Tools Coming to Blender 5.4 Grease Pencil (Developers Need Our Feedback)",
