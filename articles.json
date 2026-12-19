@@ -1,5 +1,61 @@
 [
  {
+  "title": "Blender 5.2.6 LTS and 4.5.18 LTS released",
+  "link": "https://www.blendernation.com/2026/12/19/blender-5-2-6-lts-and-4-5-18-lts-released/",
+  "date": "2026-12-19T20:00:00+00:00",
+  "summary": "The Blender Foundation released Blender 5.2.6 LTS and Blender 4.5.18 LTS. Both are maintenance updates with bug fixes only. Source",
+  "tags": [
+   "3D News"
+  ],
+  "source": "BlenderNation",
+  "is_addon": false,
+  "priority": false,
+  "title_ja": "Blender 5.2.6 LTS および 4.5.18 LTS がリリースされました",
+  "summary_ja": "Blender Foundation は Blender 5.2.6 LTS と Blender 4.5.18 LTS をリリースしました。どちらもバグ修正のみを含むメンテナンスアップデートです。ソース"
+ },
+ {
+  "title": "Jet Engine Test – Made in Blender",
+  "link": "https://www.blendernation.com/2026/12/19/jet-engine-test-made-in-blender/",
+  "date": "2026-12-19T16:00:00+00:00",
+  "summary": "DemNikoArt made a short animation of a jet engine test to see if his new jet engine rig holds up in a real animation scenario. A breakdown video shows how it came together in Blender and DaVinci Resol",
+  "tags": [
+   "Video"
+  ],
+  "source": "BlenderNation",
+  "is_addon": false,
+  "priority": true,
+  "title_ja": "ジェット エンジン テスト – Blender で作成",
+  "summary_ja": "DemNikoArt は、新しいジェット エンジン リグが実際のアニメーション シナリオに耐えられるかどうかを確認するために、ジェット エンジン テストの短いアニメーションを作成しました。内訳ビデオでは、Blender と DaVinci Resol がどのように連携したかを示しています"
+ },
+ {
+  "title": "Fall and Break Objects: a beginner fracture tutorial for Blender",
+  "link": "https://www.blendernation.com/2026/12/19/fall-and-break-objects-a-beginner-fracture-tutorial-for-blender/",
+  "date": "2026-12-19T12:00:00+00:00",
+  "summary": "PIXXO 3D shows beginners how to smash an object in Blender, with a neat trick so it doesn&#8217;t look broken before it hits the ground. He fractures a watertight Suzanne with the Cell Fracture add-on",
+  "tags": [
+   "Videotutorials"
+  ],
+  "source": "BlenderNation",
+  "is_addon": true,
+  "priority": false,
+  "title_ja": "オブジェクトの落下と破壊: Blender の初心者向け破壊チュートリアル",
+  "summary_ja": "PIXXO 3D は、初心者向けに、Blender でオブジェクトを粉砕する方法を示しています。オブジェクトが地面に衝突する前に壊れたように見えない巧妙なトリックが含まれています。彼は Cell Fracture アドオンを使用して防水性の Suzanne を破壊します"
+ },
+ {
+  "title": "Best of Blender Artists: 2026-51",
+  "link": "https://www.blendernation.com/2026/12/19/best-of-blender-artists-2026-51/",
+  "date": "2026-12-19T08:00:26+00:00",
+  "summary": "Every week, hundreds of artists share their work on the Blender Artists forum. I&#8217;m putting some of the best work in the spotlight in a weekly post here on BlenderNation. Source",
+  "tags": [
+   "Images"
+  ],
+  "source": "BlenderNation",
+  "is_addon": false,
+  "priority": false,
+  "title_ja": "ベスト オブ Blender アーティスト: 2026-51",
+  "summary_ja": "毎週、何百人ものアーティストが Blender Artists フォーラムで作品を共有しています。私はここ BlenderNation の毎週の投稿で、最高の作品のいくつかにスポットライトを当てています。ソース"
+ },
+ {
   "title": "Hearth & Holly: a cosy Christmas interior kit for Blender, 170 assets and 3 example rooms",
   "link": "https://www.blendernation.com/2026/12/18/hearth-holly-a-cosy-christmas-interior-kit-for-blender-170-assets-and-3-example-rooms/",
   "date": "2026-12-18T16:00:00+00:00",
