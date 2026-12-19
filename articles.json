@@ -1,5 +1,47 @@
 [
  {
+  "title": "Hearth & Holly: a cosy Christmas interior kit for Blender, 170 assets and 3 example rooms",
+  "link": "https://www.blendernation.com/2026/12/18/hearth-holly-a-cosy-christmas-interior-kit-for-blender-170-assets-and-3-example-rooms/",
+  "date": "2026-12-18T16:00:00+00:00",
+  "summary": "Hearth &#038; Holly is a kit from Sonneblom Digitaal for building cosy Christmas scenes in Blender in minutes. It has 170 assets in 13 catalogues. Source",
+  "tags": [
+   "Models & Rigs"
+  ],
+  "source": "BlenderNation",
+  "is_addon": false,
+  "priority": true,
+  "title_ja": "Hearth & Holly: Blender 用の居心地の良いクリスマス インテリア キット、170 のアセットと 3 つのサンプル ルーム",
+  "summary_ja": "Hearth & Holly は、Blender で数分で居心地の良いクリスマス シーンを構築するための Sonneblom Digitaal のキットです。 13 のカタログに 170 のアセットが含まれています。ソース"
+ },
+ {
+  "title": "Blender52 is BACK in 2027",
+  "link": "https://www.blendernation.com/2026/12/18/blender52-is-back-in-2027/",
+  "date": "2026-12-18T12:00:00+00:00",
+  "summary": "Blender52 is back in 2027, with a new look, a new website and 52 weekly prompts to keep you inspired. Source",
+  "tags": [
+   "3D News"
+  ],
+  "source": "BlenderNation",
+  "is_addon": false,
+  "priority": false,
+  "title_ja": "Blender52 が 2027 年に復活",
+  "summary_ja": "Blender52 は、新しい外観、新しい Web サイト、そしてインスピレーションを維持するための 52 週間のプロンプトを備えて 2027 年に戻ってきました。ソース"
+ },
+ {
+  "title": "Blender Jobs for December 18, 2026",
+  "link": "https://www.blendernation.com/2026/12/18/blender-jobs-for-december-18-2026/",
+  "date": "2026-12-18T10:15:00+00:00",
+  "summary": "Here&#8217;s an overview of the most recent Blender jobs on Blender Artists, ArtStation and 3djobs.xyz: Principal / Senior Environment Artist (Unannounced AAA Title &#124; Remote) Europe For more jobs",
+  "tags": [
+   "Jobs"
+  ],
+  "source": "BlenderNation",
+  "is_addon": false,
+  "priority": false,
+  "title_ja": "2026 年 12 月 18 日の Blender の求人",
+  "summary_ja": "Blender Artists、ArtStation、3djobs.xyz での最新の Blender の求人の概要は次のとおりです: プリンシパル / シニア環境アーティスト (未発表の AAA タイトル | リモート) ヨーロッパ 他の求人についてはこちら"
+ },
+ {
   "title": "Koshizu Trees 1.0.1: Japanese garden trees for Blender, with five evergreens coming free in v1.1",
   "link": "https://www.blendernation.com/2026/12/17/koshizu-trees-1-0-1-japanese-garden-trees-for-blender-with-five-evergreens-coming-free-in-v1-1/",
   "date": "2026-12-17T20:00:00+00:00",
