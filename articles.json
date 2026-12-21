@@ -1,5 +1,47 @@
 [
  {
+  "title": "Blenda 4D 1.0 Released: Free Motion Design Add-on Adds Particles, Dynamics and Volumes",
+  "link": "https://www.blendernation.com/2026/12/20/blenda-4d-1-0-released-free-motion-design-add-on-adds-particles-dynamics-and-volumes/",
+  "date": "2026-12-20T16:00:00+00:00",
+  "summary": "Blenda 4D 1.0 is out: a free, open-source add-on that gives Blender 5.2 and later a motion design layout and workflow. This is its biggest update since the first release. Source",
+  "tags": [
+   "Add-ons"
+  ],
+  "source": "BlenderNation",
+  "is_addon": true,
+  "priority": false,
+  "title_ja": "Blenda 4D 1.0 リリース: 無料のモーション デザイン アドオンでパーティクル、ダイナミクス、ボリュームを追加",
+  "summary_ja": "Blenda 4D 1.0 がリリースされました。これは、Blender 5.2 以降にモーション デザイン レイアウトとワークフローを提供する、無料のオープンソース アドオンです。これは、最初のリリース以来最大のアップデートです。ソース"
+ },
+ {
+  "title": "Text Dissolve Effect: grow a snowy title with volumes in Geometry Nodes",
+  "link": "https://www.blendernation.com/2026/12/20/text-dissolve-effect-grow-a-snowy-title-with-volumes-in-geometry-nodes/",
+  "date": "2026-12-20T12:00:00+00:00",
+  "summary": "CG Boost turns a text object into a snow title that grows out of nowhere, using volumes in Geometry Nodes. The text is converted into a volume with a Volume Cube and a Raycast-based density map, then ",
+  "tags": [
+   "Videotutorials"
+  ],
+  "source": "BlenderNation",
+  "is_addon": false,
+  "priority": false,
+  "title_ja": "テキスト ディゾルブ エフェクト: ジオメトリ ノードのボリュームで雪のタイトルを成長させます",
+  "summary_ja": "CG Boost は、ジオメトリ ノードのボリュームを使用して、テキスト オブジェクトをどこからともなく成長する雪のタイトルに変換します。テキストは、ボリューム キューブとレイキャスト ベースの密度マップを使用してボリュームに変換され、"
+ },
+ {
+  "title": "Free Blender Modeling Coach adds English lessons and in-viewport feedback",
+  "link": "https://www.blendernation.com/2026/12/20/free-blender-modeling-coach-adds-english-lessons-and-in-viewport-feedback/",
+  "date": "2026-12-20T08:00:00+00:00",
+  "summary": "Modeling Coach offers free Blender lessons for beginners, with feedback on the models they actually make. The open-source extension checks your mesh against each lesson’s requirements and gives specif",
+  "tags": [
+   "Add-ons"
+  ],
+  "source": "BlenderNation",
+  "is_addon": true,
+  "priority": true,
+  "title_ja": "無料の Blender Modeling Coach により、英語のレッスンとビューポート内のフィードバックが追加されます",
+  "summary_ja": "Modeling Coach では、初心者向けに、実際に作成したモデルのフィードバック付きの Blender レッスンを無料で提供しています。オープンソースの拡張機能は、各レッスンの要件に照らしてメッシュをチェックし、特定の"
+ },
+ {
   "title": "Blender 5.2.6 LTS and 4.5.18 LTS released",
   "link": "https://www.blendernation.com/2026/12/19/blender-5-2-6-lts-and-4-5-18-lts-released/",
   "date": "2026-12-19T20:00:00+00:00",
