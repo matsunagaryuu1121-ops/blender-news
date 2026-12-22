@@ -1,5 +1,48 @@
 [
  {
+  "title": "Theo’s Garden: turning Grease Pencil art into a 3D-printed shadow box",
+  "link": "https://www.blendernation.com/2026/12/21/theos-garden-turning-grease-pencil-art-into-a-3d-printed-shadow-box/",
+  "date": "2026-12-21T16:00:00+00:00",
+  "summary": "Kevin (Kevandram) turned a Grease Pencil animation he made six years ago into an illuminated, 3D-printed shadow box, designed entirely in Blender. He redraws each element as flat Grease Pencil line ar",
+  "tags": [
+   "3D Printing",
+   "Video"
+  ],
+  "source": "BlenderNation",
+  "is_addon": false,
+  "priority": false,
+  "title_ja": "Theo's Garden: グリース ペンシル アートを 3D プリントのシャドー ボックスに変える",
+  "summary_ja": "Kevin (Kevandram) は、6 年前に作成したグリース ペンシル アニメーションを、完全に Blender でデザインされた照明付きの 3D プリント シャドウ ボックスに変えました。彼は各要素を平らなグリース ペンシルの線として再描画します。"
+ },
+ {
+  "title": "Abstract eyes that build themselves out of a single curve in Blender",
+  "link": "https://www.blendernation.com/2026/12/21/abstract-eyes-that-build-themselves-out-of-a-single-curve-in-blender/",
+  "date": "2026-12-21T12:00:00+00:00",
+  "summary": "Ducky 3D builds an abstract eyeball that forms itself out of a single curve. The whole trick is an array: one curved string, duplicated in a circle with a random offset, becomes the strands of the iri",
+  "tags": [
+   "Videotutorials"
+  ],
+  "source": "BlenderNation",
+  "is_addon": false,
+  "priority": false,
+  "title_ja": "Blender の単一の曲線から構築される抽象的な目",
+  "summary_ja": "Ducky 3D は、単一の曲線からそれ自体を形成する抽象的な目玉を構築します。全体のトリックは配列です。ランダムなオフセットで円形に複製された 1 本の曲線の文字列が、iri のストランドになります。"
+ },
+ {
+  "title": "Clayvoyant: Open-Source Blender Pipeline for Procedural SDF Clay Stop-Motion from YAML",
+  "link": "https://www.blendernation.com/2026/12/21/clayvoyant-open-source-blender-pipeline-for-procedural-sdf-clay-stop-motion-from-yaml/",
+  "date": "2026-12-21T08:00:00+00:00",
+  "summary": "Ibrahim Sultan released Clayvoyant, an open-source Python and Blender pipeline that turns plain YAML scene files into voiced, subtitled clay stop-motion films, running entirely on your own computer. S",
+  "tags": [
+   "Development"
+  ],
+  "source": "BlenderNation",
+  "is_addon": false,
+  "priority": false,
+  "title_ja": "Clayvoyant: YAML からの手続き型 SDF Clay ストップモーション用のオープンソース Blender パイプライン",
+  "summary_ja": "Ibrahim Sultan は、オープンソースの Python および Blender パイプラインである Clayvoyant をリリースしました。これは、プレーンな YAML シーン ファイルを、音声付きの字幕付きクレイ ストップモーション フィルムに変換し、完全に自分のコンピューター上で実行できます。 S"
+ },
+ {
   "title": "Blenda 4D 1.0 Released: Free Motion Design Add-on Adds Particles, Dynamics and Volumes",
   "link": "https://www.blendernation.com/2026/12/20/blenda-4d-1-0-released-free-motion-design-add-on-adds-particles-dynamics-and-volumes/",
   "date": "2026-12-20T16:00:00+00:00",
