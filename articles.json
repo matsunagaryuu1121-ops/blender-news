@@ -1,5 +1,47 @@
 [
  {
+  "title": "Why your Blender textures look fake, and how to fix them",
+  "link": "https://www.blendernation.com/2026/12/22/why-your-blender-textures-look-fake-and-how-to-fix-them/",
+  "date": "2026-12-22T16:00:00+00:00",
+  "summary": "Added PBR textures to an outdoor scene and it still looks CGI? DECODED walks through a few quick fixes that make exterior materials sit together much better. You&#8217;ll learn how a few simple node t",
+  "tags": [
+   "Videotutorials"
+  ],
+  "source": "BlenderNation",
+  "is_addon": false,
+  "priority": false,
+  "title_ja": "Blender テクスチャが偽物に見える理由とその修正方法",
+  "summary_ja": "屋外シーンに PBR テクスチャを追加しても CGI のように見えますか? DECODED では、外装マテリアルの結合をより良くするためのいくつかの簡単な修正を説明します。いくつかの単純なノードをどのように構築するかを学びます。"
+ },
+ {
+  "title": "Frame Perfect: light dark 3D models and black materials in Blender",
+  "link": "https://www.blendernation.com/2026/12/22/frame-perfect-light-dark-3d-models-and-black-materials-in-blender/",
+  "date": "2026-12-22T12:00:00+00:00",
+  "summary": "VeeVeeVee's Frame Perfect add-on gets 19 studio lighting looks built to light dark 3D models and matte or glossy black materials, which tend to go flat under Blender's default lighting. Source",
+  "tags": [
+   "Add-ons"
+  ],
+  "source": "BlenderNation",
+  "is_addon": true,
+  "priority": true,
+  "title_ja": "Frame Perfect: Blender の明るい暗い 3D モデルと黒いマテリアル",
+  "summary_ja": "VeeVeeVee の Frame Perfect アドオンには、Blender のデフォルトのライティングでは平坦になりがちな暗い 3D モデルやマットまたは光沢のある黒のマテリアルを照らすために構築された 19 のスタジオ ライティング ルックが含まれています。ソース"
+ },
+ {
+  "title": "Behind the Scenes: The Shattered Dominion",
+  "link": "https://www.blendernation.com/2026/12/22/behind-the-scenes-the-shattered-dominion/",
+  "date": "2026-12-22T08:00:00+00:00",
+  "summary": "Zubin Sahney shot ten models on a white background in a single studio day, then built a crown, armor, creatures and an entire realm around each of them in Blender. Source",
+  "tags": [
+   "Behind the Scenes"
+  ],
+  "source": "BlenderNation",
+  "is_addon": false,
+  "priority": true,
+  "title_ja": "舞台裏: 砕かれた支配",
+  "summary_ja": "Zubin Sahney は 1 日のスタジオで白い背景で 10 人のモデルを撮影し、その後、Blender で王冠、鎧、生き物、そしてそれぞれの周囲に領域全体を構築しました。ソース"
+ },
+ {
   "title": "Theo’s Garden: turning Grease Pencil art into a 3D-printed shadow box",
   "link": "https://www.blendernation.com/2026/12/21/theos-garden-turning-grease-pencil-art-into-a-3d-printed-shadow-box/",
   "date": "2026-12-21T16:00:00+00:00",
