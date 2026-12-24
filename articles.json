@@ -1,5 +1,47 @@
 [
  {
+  "title": "Create Low Poly Vehicles",
+  "link": "https://www.blendernation.com/2026/12/23/create-low-poly-vehicles/",
+  "date": "2026-12-23T16:00:00+00:00",
+  "summary": "Ryan King Art shows how to model three low poly vehicles in Blender. Source",
+  "tags": [
+   "Videotutorials"
+  ],
+  "source": "BlenderNation",
+  "is_addon": false,
+  "priority": true,
+  "title_ja": "ローポリの乗り物を作成する",
+  "summary_ja": "Ryan King Artが、Blenderで3つのローポリ車両をモデリングする方法を紹介しています。出典"
+ },
+ {
+  "title": "Smear Lab: One-frame motion smears without stretching the face",
+  "link": "https://www.blendernation.com/2026/12/23/smear-lab-one-frame-motion-smears-without-stretching-the-face/",
+  "date": "2026-12-23T12:00:00+00:00",
+  "summary": "Smear Lab is a free, open-source Blender add-on that creates editable one-frame motion smears while keeping selected parts of a character readable. Source",
+  "tags": [
+   "Add-ons"
+  ],
+  "source": "BlenderNation",
+  "is_addon": true,
+  "priority": false,
+  "title_ja": "スマッジラボ：顔を伸ばさずに1フレームで動きをスマッジします",
+  "summary_ja": "Smear Labは、キャラクターの選択部分を見やすく保ちながら、編集可能な1フレームのモーションスミアを作成する、無料のオープンソースBlenderアドオンです。ソース"
+ },
+ {
+  "title": "The Escapini Brothers 3",
+  "link": "https://www.blendernation.com/2026/12/23/the-escapini-brothers-3/",
+  "date": "2026-12-23T08:00:00+00:00",
+  "summary": "The third Escapini Brothers short brings speed, humor and action, animated entirely in Blender with Grease Pencil. Source",
+  "tags": [
+   "Art"
+  ],
+  "source": "BlenderNation",
+  "is_addon": false,
+  "priority": false,
+  "title_ja": "エスカピーニ兄弟3",
+  "summary_ja": "3作目のエスカピニ兄弟のショートフィルムは、スピード感、ユーモア、アクションが満載で、すべてBlenderのGrease Pencilでアニメーション化されています。出典"
+ },
+ {
   "title": "Why your Blender textures look fake, and how to fix them",
   "link": "https://www.blendernation.com/2026/12/22/why-your-blender-textures-look-fake-and-how-to-fix-them/",
   "date": "2026-12-22T16:00:00+00:00",
