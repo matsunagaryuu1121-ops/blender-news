@@ -1,5 +1,61 @@
 [
  {
+  "title": "Rigging Grease Pencil Characters in Blender",
+  "link": "https://www.blendernation.com/2026/12/25/rigging-grease-pencil-characters-in-blender/",
+  "date": "2026-12-25T16:00:00+00:00",
+  "summary": "Kenan Proffitt’s latest tutorial is a starter guide to creating Grease Pencil character rigs in Blender. You’ll learn how to build a rig for a 2D character and prepare it for animation. Source",
+  "tags": [
+   "Videotutorials"
+  ],
+  "source": "BlenderNation",
+  "is_addon": false,
+  "priority": true,
+  "title_ja": "Blender でグリースペンシルキャラクターをリギングする",
+  "summary_ja": "Kenan Proffitt の最新チュートリアルは、Blender でグリース ペンシル キャラクター リグを作成するためのスターター ガイドです。 2D キャラクター用のリグを構築し、アニメーション用に準備する方法を学びます。ソース"
+ },
+ {
+  "title": "Holiday Cookies Tutorial",
+  "link": "https://www.blendernation.com/2026/12/25/holiday-cookies-tutorial/",
+  "date": "2026-12-25T12:00:05+00:00",
+  "summary": "Let&#8217;s use some nifty modeling tricks and physics simulation in Blender and create a holiday themed cookie plate. Source",
+  "tags": [
+   "Videotutorials"
+  ],
+  "source": "BlenderNation",
+  "is_addon": false,
+  "priority": true,
+  "title_ja": "ホリデー クッキーのチュートリアル",
+  "summary_ja": "Blender で気の利いたモデリング トリックと物理シミュレーションを使用して、ホリデー テーマのクッキー プレートを作成しましょう。ソース"
+ },
+ {
+  "title": "Blender Jobs for December 25, 2026",
+  "link": "https://www.blendernation.com/2026/12/25/blender-jobs-for-december-25-2026/",
+  "date": "2026-12-25T10:15:00+00:00",
+  "summary": "Here&#8217;s an overview of the most recent Blender jobs on Blender Artists, ArtStation and 3djobs.xyz: Character &#038; Background Artist For more jobs, look here. Source",
+  "tags": [
+   "Jobs"
+  ],
+  "source": "BlenderNation",
+  "is_addon": false,
+  "priority": false,
+  "title_ja": "2026 年 12 月 25 日の Blender の求人",
+  "summary_ja": "ここでは、Blender Artists、ArtStation、3djobs.xyz での最新の Blender の仕事の概要を示します: キャラクター & 背景アーティスト その他の仕事については、ここをご覧ください。ソース"
+ },
+ {
+  "title": "How Ray Tracing Works in Blender – 50 Years of Rendering Explained",
+  "link": "https://www.blendernation.com/2026/12/25/how-ray-tracing-works-in-blender-50-years-of-rendering-explained/",
+  "date": "2026-12-25T08:00:00+00:00",
+  "summary": "Richard Yot gives a condensed overview of rendering technology, starting with raster engines and moving to ray tracing a and full spectral renderers. Worth a watch if you want to learn some of the the",
+  "tags": [
+   "3D News"
+  ],
+  "source": "BlenderNation",
+  "is_addon": false,
+  "priority": false,
+  "title_ja": "Blender でのレイ トレーシングの仕組み – 50 年にわたるレンダリングの解説",
+  "summary_ja": "Richard Yot は、ラスター エンジンから始まり、レイ トレーシングやフル スペクトル レンダラーに至るまで、レンダリング テクノロジーの概要を凝縮しています。の一部を学びたい場合は、見る価値があります。"
+ },
+ {
   "title": "Free Model Download: Airport Ground Support Vehicles – Baggage Tractor, Cart, Cone and Chocks",
   "link": "https://www.blendernation.com/2026/12/24/free-model-download-airport-ground-support-vehicles-baggage-tractor-cart-cone-and-chocks/",
   "date": "2026-12-24T08:00:00+00:00",
