@@ -1,5 +1,47 @@
 [
  {
+  "title": "Rendering a 240-Frame 1080p Blender 5.2 Cycles Flythrough of the Library of Alexandria",
+  "link": "https://www.blendernation.com/2026/12/26/rendering-a-240-frame-1080p-blender-5-2-cycles-flythrough-of-the-library-of-alexandria/",
+  "date": "2026-12-26T16:00:00+00:00",
+  "summary": "A procedural Blender reconstruction of the Great Library of Alexandria comes with a Cycles flythrough, an interactive browser walkthrough and a detailed technical breakdown. Source",
+  "tags": [
+   "Cycles"
+  ],
+  "source": "BlenderNation",
+  "is_addon": false,
+  "priority": false,
+  "title_ja": "アレクサンドリア図書館の 240 フレーム 1080p Blender 5.2 サイクル フライスルーのレンダリング",
+  "summary_ja": "アレクサンドリア大図書館の Blender によるプロシージャルな再構築には、Cycles フライスルー、インタラクティブなブラウザーのウォークスルー、および詳細な技術的内訳が付属しています。ソース"
+ },
+ {
+  "title": "Real Curvature in Blender Eevee (Geometry Nodes)",
+  "link": "https://www.blendernation.com/2026/12/26/real-curvature-in-blender-eevee-geometry-nodes/",
+  "date": "2026-12-26T12:00:00+00:00",
+  "summary": "Jim Morren shows how to generate real curvature data with Geometry Nodes and use it in materials in both Eevee and Cycles. Because the setup reads directly from the mesh, the result stays consistent w",
+  "tags": [
+   "Videotutorials"
+  ],
+  "source": "BlenderNation",
+  "is_addon": false,
+  "priority": true,
+  "title_ja": "Blender Eevee の実際の曲率 (ジオメトリ ノード)",
+  "summary_ja": "Jim Morren は、ジオメトリ ノードを使用して実際の曲率データを生成し、それを Eevee と Cycles の両方のマテリアルで使用する方法を示します。セットアップはメッシュから直接読み取るため、結果は一貫したままになります。"
+ },
+ {
+  "title": "How does High Bandwidth Memory Work and How is it Made?",
+  "link": "https://www.blendernation.com/2026/12/26/how-does-high-bandwidth-memory-work-and-how-is-it-made/",
+  "date": "2026-12-26T08:00:00+00:00",
+  "summary": "This video explores how High Bandwidth Memory works, how it is manufactured, and why it is so difficult and expensive to build. Source",
+  "tags": [
+   "Video"
+  ],
+  "source": "BlenderNation",
+  "is_addon": false,
+  "priority": false,
+  "title_ja": "高帯域幅メモリはどのように機能し、どのように作られるのでしょうか?",
+  "summary_ja": "このビデオでは、高帯域幅メモリがどのように機能するか、どのように製造されるか、そしてなぜ製造が非常に困難で高価なのかを説明します。ソース"
+ },
+ {
   "title": "Rigging Grease Pencil Characters in Blender",
   "link": "https://www.blendernation.com/2026/12/25/rigging-grease-pencil-characters-in-blender/",
   "date": "2026-12-25T16:00:00+00:00",
