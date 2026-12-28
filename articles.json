@@ -1,5 +1,47 @@
 [
  {
+  "title": "How to Rig a Bandit in Blender (Step-by-Step)",
+  "link": "https://www.blendernation.com/2026/12/27/how-to-rig-a-bandit-in-blender-step-by-step/",
+  "date": "2026-12-27T16:00:00+00:00",
+  "summary": "Brian Kouhi shares a free step-by-step guide to rigging a cartoony character in Blender, with downloadable assets for following along. Source",
+  "tags": [
+   "Tutorials"
+  ],
+  "source": "BlenderNation",
+  "is_addon": false,
+  "priority": true,
+  "title_ja": "Blender でバンディットをリグする方法 (ステップバイステップ)",
+  "summary_ja": "Brian Kouhi が、Blender で漫画のようなキャラクターをリグするための無料のステップバイステップ ガイドと、ダウンロード可能なアセットを共有しています。ソース"
+ },
+ {
+  "title": "Orthographic Plotter: Match Blender Cameras to Isometric and Technical Drawings",
+  "link": "https://www.blendernation.com/2026/12/27/orthographic-plotter-match-blender-cameras-to-isometric-and-technical-drawings/",
+  "date": "2026-12-27T10:00:00+00:00",
+  "summary": "Orthographic Plotter is Mark Kingsnorth's new Blender add-on for matching an orthographic camera to isometric, dimetric or trimetric drawings. Source",
+  "tags": [
+   "Add-ons"
+  ],
+  "source": "BlenderNation",
+  "is_addon": true,
+  "priority": false,
+  "title_ja": "正投影プロッター: Blender カメラをアイソメ図および技術図面に一致させる",
+  "summary_ja": "Orthographic Plotter は、正投影カメラを等角図、等角投影図、または三角投影図に一致させるための Mark Kingsnorth の新しい Blender アドオンです。ソース"
+ },
+ {
+  "title": "FDMfier – Make your Blender models look 3D printed",
+  "link": "https://www.blendernation.com/2026/12/27/fdmfier-make-your-blender-models-look-3d-printed/",
+  "date": "2026-12-27T08:00:00+00:00",
+  "summary": "FDMfier is a free, open-source Blender add-on that recreates the look of FDM 3D prints with actual geometry. Source",
+  "tags": [
+   "Add-ons"
+  ],
+  "source": "BlenderNation",
+  "is_addon": true,
+  "priority": true,
+  "title_ja": "FDMfier – Blender モデルを 3D プリントしたように見せます",
+  "summary_ja": "FDMfier は、実際のジオメトリを使用して FDM 3D プリントの外観を再現する、無料のオープンソース Blender アドオンです。ソース"
+ },
+ {
   "title": "Rendering a 240-Frame 1080p Blender 5.2 Cycles Flythrough of the Library of Alexandria",
   "link": "https://www.blendernation.com/2026/12/26/rendering-a-240-frame-1080p-blender-5-2-cycles-flythrough-of-the-library-of-alexandria/",
   "date": "2026-12-26T16:00:00+00:00",
