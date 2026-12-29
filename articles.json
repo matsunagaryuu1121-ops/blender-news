@@ -1,5 +1,33 @@
 [
  {
+  "title": "Dandelion animation",
+  "link": "https://www.blendernation.com/2026/12/28/dandelion-animation/",
+  "date": "2026-12-28T16:00:00+00:00",
+  "summary": "Nacho Herranz follows a dandelion seed's ten-second flight in an animation based on real physics. Source",
+  "tags": [
+   "Video"
+  ],
+  "source": "BlenderNation",
+  "is_addon": false,
+  "priority": false,
+  "title_ja": "タンポポのアニメーション",
+  "summary_ja": "ナチョ・ヘランツは、実際の物理学に基づいたアニメーションでタンポポの種の 10 秒間の飛行を追跡します。ソース"
+ },
+ {
+  "title": "The 1 Idea That Makes Blender Simulation Zones Click",
+  "link": "https://www.blendernation.com/2026/12/28/the-1-idea-that-makes-blender-simulation-zones-click/",
+  "date": "2026-12-28T08:00:00+00:00",
+  "summary": "Richard Yot demystifies Simulation Zones in Blender's Geometry Nodes in a short tutorial. Source",
+  "tags": [
+   "Videotutorials"
+  ],
+  "source": "BlenderNation",
+  "is_addon": false,
+  "priority": false,
+  "title_ja": "Blender シミュレーション ゾーンをクリックさせる 1 つのアイデア",
+  "summary_ja": "Richard Yot が短いチュートリアルで、Blender のジオメトリ ノードのシミュレーション ゾーンをわかりやすく説明します。ソース"
+ },
+ {
   "title": "How to Rig a Bandit in Blender (Step-by-Step)",
   "link": "https://www.blendernation.com/2026/12/27/how-to-rig-a-bandit-in-blender-step-by-step/",
   "date": "2026-12-27T16:00:00+00:00",
