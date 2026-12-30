@@ -1,5 +1,47 @@
 [
  {
+  "title": "Sculpting a Stylized Female Head in Blender",
+  "link": "https://www.blendernation.com/2026/12/29/sculpting-a-stylized-female-head-in-blender/",
+  "date": "2026-12-29T16:00:00+00:00",
+  "summary": "Ryan King Art shares a five-part Blender tutorial series on creating a stylized female head character sculpt. Source",
+  "tags": [
+   "Videotutorials"
+  ],
+  "source": "BlenderNation",
+  "is_addon": false,
+  "priority": true,
+  "title_ja": "Blender で様式化された女性の頭を彫刻する",
+  "summary_ja": "Ryan King Artが、スタイライズされた女性キャラクターの頭部を彫刻するBlenderチュートリアルシリーズ（全5回）を公開しています。出典"
+ },
+ {
+  "title": "Vespa PX 150 E Engine, Taken Apart and Rebuilt",
+  "link": "https://www.blendernation.com/2026/12/29/vespa-px-150-e-engine-modeled-with-python-and-distance-fields/",
+  "date": "2026-12-29T12:00:00+00:00",
+  "summary": "Massimiliano B. rebuilt the two-stroke engine of the Vespa PX 150 E (1981–85) in Blender, generating its main parts from Python signed distance fields. A 32-second animation takes it apart and puts it",
+  "tags": [
+   "Video"
+  ],
+  "source": "BlenderNation",
+  "is_addon": false,
+  "priority": false,
+  "title_ja": "Vespa PX 150 Eエンジン、分解・再組み立て",
+  "summary_ja": "Massimiliano B.氏は、Vespa PX 150 E（1981～85年）の2ストロークエンジンをBlenderで再構築し、Pythonの符号付き距離場から主要部品を生成しました。32秒のアニメーションで、エンジンを分解し、再び組み立てます。"
+ },
+ {
+  "title": "Handmade Beads covers any mesh in beads",
+  "link": "https://www.blendernation.com/2026/12/29/handmade-beads-covers-any-mesh-in-beads/",
+  "date": "2026-12-29T08:00:00+00:00",
+  "summary": "Quvix’s Handmade Beads is a free add-on that covers a selected mesh in glossy beads with one click. Bead size, coverage and colors are adjustable, and the beads can be animated to grow over the model.",
+  "tags": [
+   "Add-ons"
+  ],
+  "source": "BlenderNation",
+  "is_addon": true,
+  "priority": true,
+  "title_ja": "手作りビーズは、あらゆるメッシュをビーズで覆います",
+  "summary_ja": "QuvixのHandmade Beadsは、ワンクリックで選択したメッシュを光沢のあるビーズで覆う無料のアドオンです。ビーズのサイズ、カバー範囲、色は調整可能で、ビーズをアニメーション化してモデル上に成長させることができます。"
+ },
+ {
   "title": "Dandelion animation",
   "link": "https://www.blendernation.com/2026/12/28/dandelion-animation/",
   "date": "2026-12-28T16:00:00+00:00",
