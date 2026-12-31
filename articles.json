@@ -1,5 +1,61 @@
 [
  {
+  "title": "Blender Channels to Watch in 2027",
+  "link": "https://www.blendernation.com/2026/12/30/blender-channels-to-watch-in-2027/",
+  "date": "2026-12-30T20:00:00+00:00",
+  "summary": "Ryan King Art shares his 2027 roundup of Blender YouTube channels, with one recommendation for topics including sculpting, game art, geometry nodes and animation. He also discusses paid courses coveri",
+  "tags": [
+   "Videotutorials"
+  ],
+  "source": "BlenderNation",
+  "is_addon": false,
+  "priority": true,
+  "title_ja": "2027 年に注目すべき Blender チャンネル",
+  "summary_ja": "Ryan King Art は、2027 年の Blender YouTube チャンネルのまとめを共有しており、スカルプト、ゲーム アート、ジオメトリ ノード、アニメーションなどのトピックに関する推奨事項が 1 つあります。有料コースについても説明しています"
+ },
+ {
+  "title": "Reevee: A New Renderer Written in Rust and Metal",
+  "link": "https://www.blendernation.com/2026/12/30/reevee-a-new-renderer-written-in-rust-and-metal/",
+  "date": "2026-12-30T16:00:00+00:00",
+  "summary": "Strictly speaking, this is a non-Blender story, but I think you'll find this interesting! Chris Weiler built Reevee, a renderer written in Rust and Metal, because rendering his animated films about bu",
+  "tags": [
+   "3D News"
+  ],
+  "source": "BlenderNation",
+  "is_addon": false,
+  "priority": false,
+  "title_ja": "Reevee: Rust と Metal で書かれた新しいレンダラー",
+  "summary_ja": "厳密に言うと、これは Blender 以外の話ですが、面白いと思っていただけると思います。 Chris Weiler は、Rust と Metal で書かれたレンダラである Reevee を構築しました。"
+ },
+ {
+  "title": "New Blender Secrets course: 90s Gamepad Modeling",
+  "link": "https://www.blendernation.com/2026/12/30/new-blender-secrets-course-90s-gamepad-modeling/",
+  "date": "2026-12-30T12:00:00+00:00",
+  "summary": "Blender Secrets’ new 90s Gamepad Modeling Course shows how to turn a 3D scan of a classic controller into an accurate model and product renders. The course is available now for $69 USD plus VAT. Sourc",
+  "tags": [
+   "Training Videos"
+  ],
+  "source": "BlenderNation",
+  "is_addon": false,
+  "priority": true,
+  "title_ja": "新しい Blender の秘密コース: 90 年代のゲームパッド モデリング",
+  "summary_ja": "Blender Secrets の新しい 90 年代ゲームパッド モデリング コースでは、クラシック コントローラーの 3D スキャンを正確なモデルと製品レンダリングに変換する方法を示します。このコースは現在、$69 USD + VAT でご利用いただけます。ソース"
+ },
+ {
+  "title": "Photorealistic Real-Time Lighting in Blender EEVEE",
+  "link": "https://www.blendernation.com/2026/12/30/photorealistic-real-time-lighting-in-blender-eevee/",
+  "date": "2026-12-30T08:00:00+00:00",
+  "summary": "Gleb Alexandrov breaks down the fundamentals of cinematic interior lighting in Blender EEVEE. The tutorial shows how to use light falloff and direction to shape 3D spaces and create mood and realism. ",
+  "tags": [
+   "Videotutorials"
+  ],
+  "source": "BlenderNation",
+  "is_addon": false,
+  "priority": false,
+  "title_ja": "Blender EEVEE のフォトリアリスティックなリアルタイム ライティング",
+  "summary_ja": "Gleb Alexandrov は、Blender EEVEE における映画のような室内照明の基礎を解明します。このチュートリアルでは、光の減衰と方向を使用して 3D 空間を形成し、ムードとリアリズムを作成する方法を示します。"
+ },
+ {
   "title": "Sculpting a Stylized Female Head in Blender",
   "link": "https://www.blendernation.com/2026/12/29/sculpting-a-stylized-female-head-in-blender/",
   "date": "2026-12-29T16:00:00+00:00",
