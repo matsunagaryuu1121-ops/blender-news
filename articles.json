@@ -1,5 +1,61 @@
 [
  {
+  "title": "Blender Annual Fundaiser: €270,000 Raised!",
+  "link": "https://www.blendernation.com/2026/12/31/blender-annual-fundaiser-e270000-raised/",
+  "date": "2026-12-31T20:00:55+00:00",
+  "summary": "The Blender Foundation&#8217;s annual fundraiser has wrapped up, and it&#8217;s time to reflect on the results. In just 35 days, nearly 20,000 Blender users around the globe came together and raised €",
+  "tags": [
+   "Blender Foundation"
+  ],
+  "source": "BlenderNation",
+  "is_addon": false,
+  "priority": false,
+  "title_ja": "Blender 年次募金活動: 270,000 ユーロが集まりました!",
+  "summary_ja": "Blender Foundation の年次募金活動が終了し、結果を振り返るときが来ました。わずか 35 日間で、世界中の 20,000 人近くの Blender ユーザーが集まり、€ を集めました。"
+ },
+ {
+  "title": "DELIRIUM: Adding animated characters to live footage in Blender",
+  "link": "https://www.blendernation.com/2026/12/31/delirium-adding-animated-characters-to-live-footage-in-blender/",
+  "date": "2026-12-31T16:00:00+00:00",
+  "summary": "Ruslan Voloshchuk’s DELIRIUM is about feeling alone in a crowd at Christmas. It's creepy and I love it! Source",
+  "tags": [
+   "Video"
+  ],
+  "source": "BlenderNation",
+  "is_addon": false,
+  "priority": false,
+  "title_ja": "DELIRIUM: Blender でライブ映像にアニメーション キャラクターを追加する",
+  "summary_ja": "ルスラン・ヴォロシュチュクの『DELIRIUM』は、クリスマスに群衆の中で孤独を感じることをテーマにしています。不気味で大好きです！ソース"
+ },
+ {
+  "title": "PS1 Look turns Blender scenes into PlayStation-style renders",
+  "link": "https://www.blendernation.com/2026/12/31/ps1-look-turns-blender-scenes-into-playstation-style-renders/",
+  "date": "2026-12-31T12:00:00+00:00",
+  "summary": "Noham677’s free PS1 Look Python script makes an existing Blender scene render like a game from the first PlayStation. It uses the scene’s own camera, lights and materials: paste it into the Scripting ",
+  "tags": [
+   "Add-ons"
+  ],
+  "source": "BlenderNation",
+  "is_addon": true,
+  "priority": false,
+  "title_ja": "PS1 Look は Blender シーンを PlayStation スタイルのレンダリングに変換します",
+  "summary_ja": "Noham677 の無料の PS1 Look Python スクリプトは、既存の Blender シーンを初代 PlayStation のゲームのようにレンダリングします。シーン独自のカメラ、ライト、マテリアルを使用します。それをスクリプトに貼り付けます。"
+ },
+ {
+  "title": "Celtic3d Knotwork designs Celtic knots in Blender for laser engraving",
+  "link": "https://www.blendernation.com/2026/12/31/celtic3d-knotwork-designs-celtic-knots-in-blender-for-laser-engraving/",
+  "date": "2026-12-31T08:00:00+00:00",
+  "summary": "Gavin Bain’s Celtic3d Knotwork add-on builds Celtic interlace on a grid of dots, with editable breaks, weave and relief. The free version supports flat panels, borders and crosses, every export format",
+  "tags": [
+   "Add-ons"
+  ],
+  "source": "BlenderNation",
+  "is_addon": true,
+  "priority": false,
+  "title_ja": "Celtic3d Knotwork は、レーザー彫刻用に Blender でケルトの結び目をデザインします",
+  "summary_ja": "Gavin Bain の Celtic3d Knotwork アドオンは、編集可能なブレイク、ウィーブ、レリーフを備えたドットのグリッド上にケルト インターレースを構築します。無料版は、フラットパネル、ボーダー、クロス、あらゆるエクスポート形式をサポートしています"
+ },
+ {
   "title": "Blender Channels to Watch in 2027",
   "link": "https://www.blendernation.com/2026/12/30/blender-channels-to-watch-in-2027/",
   "date": "2026-12-30T20:00:00+00:00",
