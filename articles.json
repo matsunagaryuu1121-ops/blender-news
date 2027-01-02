@@ -1,5 +1,75 @@
 [
  {
+  "title": "CharMorph 0.4.3 and Vitruvian 2.0 released",
+  "link": "https://www.blendernation.com/2027/01/01/charmorph-0-4-3-and-vitruvian-2-0-released/",
+  "date": "2027-01-01T16:00:00+00:00",
+  "summary": "The Blender Character Project has released free, open-source updates to CharMorph and its Vitruvian character. CharMorph 0.4.3 speeds up morphing and fitting high-poly characters and adds support for ",
+  "tags": [
+   "3D News"
+  ],
+  "source": "BlenderNation",
+  "is_addon": false,
+  "priority": true,
+  "title_ja": "CharMorph 0.4.3とVitruvian 2.0がリリースされました",
+  "summary_ja": "Blender Character Projectは、CharMorphとそのヴィトルヴィウス的キャラクターの無料のオープンソースアップデートをリリースしました。CharMorph 0.4.3は、ハイポリキャラクターのモーフィングとフィッティングを高速化し、次のサポートを追加します。"
+ },
+ {
+  "title": "LED Sign & Lightbox Maker: type a word or load an SVG in Blender and get printable LED channel letters with the strip and power plan",
+  "link": "https://www.blendernation.com/2027/01/01/led-sign-lightbox-maker-type-a-word-or-load-an-svg-in-blender-and-get-printable-led-channel-letters-with-the-strip-and-power-plan/",
+  "date": "2027-01-01T12:00:00+00:00",
+  "summary": "LED Sign &#038; Lightbox Maker is a Blender add-on for making real LED signs. Type a word, load an SVG or pick a curve and press Make LED sign. You get the separate parts of a channel-letter sign or a",
+  "tags": [
+   "Add-ons"
+  ],
+  "source": "BlenderNation",
+  "is_addon": true,
+  "priority": false,
+  "title_ja": "LEDサイン＆ライトボックスメーカー：Blenderで単語を入力するかSVGを読み込むと、ストリップと電源プランを含む印刷可能なLEDチャンネルレターが作成できます",
+  "summary_ja": "LED Sign & Lightbox Makerは、本物のLEDサインを作成するためのBlenderアドオンです。単語を入力するか、SVGを読み込むか、曲線を選択して「LEDサインを作成」を押します。チャンネルレターサインの別々のパーツ、または"
+ },
+ {
+  "title": "Blender Jobs for January 1, 2027",
+  "link": "https://www.blendernation.com/2027/01/01/blender-jobs-for-january-1-2027/",
+  "date": "2027-01-01T10:15:00+00:00",
+  "summary": "Here&#8217;s an overview of the most recent Blender jobs on Blender Artists, ArtStation and 3djobs.xyz: Blender Artist to create swarm of hornets for Indie feature For more jobs, look here. Source",
+  "tags": [
+   "Jobs"
+  ],
+  "source": "BlenderNation",
+  "is_addon": false,
+  "priority": false,
+  "title_ja": "2027年1月1日のBlenderの求人情報",
+  "summary_ja": "Blender Artists、ArtStation、3djobs.xyzにおける最新のBlender関連求人の概要は次のとおりです。インディーズ映画のためにスズメバチの群れを作成するBlenderアーティストその他の求人については、こちらをご覧ください。出典"
+ },
+ {
+  "title": "Best of Blender Artists: 2027-53",
+  "link": "https://www.blendernation.com/2027/01/01/best-of-blender-artists-2027-53/",
+  "date": "2027-01-01T09:57:59+00:00",
+  "summary": "Every week, hundreds of artists share their work on the Blender Artists forum. I&#8217;m putting some of the best work in the spotlight in a weekly post here on BlenderNation. Source",
+  "tags": [
+   "Images"
+  ],
+  "source": "BlenderNation",
+  "is_addon": false,
+  "priority": false,
+  "title_ja": "Blenderアーティストのベスト作品：2027-53",
+  "summary_ja": "毎週、何百人ものアーティストがBlender Artistsフォーラムで作品を共有しています。ここでは、BlenderNationの週間記事で、最高の作品のいくつかを紹介しています。出典"
+ },
+ {
+  "title": "Break a wall only where it gets hit",
+  "link": "https://www.blendernation.com/2027/01/01/break-a-wall-only-where-it-gets-hit/",
+  "date": "2027-01-01T08:00:00+00:00",
+  "summary": "Fabian shares a free tutorial and scenes for fracturing a wall only where an object hits it, using Cell Fracture and rigid bodies. Source",
+  "tags": [
+   "Videotutorials"
+  ],
+  "source": "BlenderNation",
+  "is_addon": false,
+  "priority": true,
+  "title_ja": "壁にぶつかった箇所だけを壊す",
+  "summary_ja": "Fabianさんが、Cell Fractureと剛体を使用して、物体が衝突した箇所のみ壁を破壊するチュートリアルとシーンを無料で公開しています。出典"
+ },
+ {
   "title": "Blender Annual Fundaiser: €270,000 Raised!",
   "link": "https://www.blendernation.com/2026/12/31/blender-annual-fundaiser-e270000-raised/",
   "date": "2026-12-31T20:00:55+00:00",
